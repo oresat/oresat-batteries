@@ -65,7 +65,7 @@
           "min_thickness": 0.127,
           "pad_connection": 2,
           "remove_islands": 0,
-          "thermal_relief_gap": 0.127,
+          "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
       },
@@ -77,14 +77,6 @@
         }
       ],
       "drc_exclusions": [
-        [
-          "clearance|177350000|67650000|b13ae865-b3ef-461d-bb62-a1d05439908f|ecef5fa7-3a02-4963-b1e2-94cd4f5c8c0b",
-          ""
-        ],
-        [
-          "clearance|177350000|67650000|e57f6a04-3e40-455c-9f98-5617de81e202|ecef5fa7-3a02-4963-b1e2-94cd4f5c8c0b",
-          ""
-        ],
         [
           "courtyards_overlap|101206100|119158600|33d34d23-8c17-4c86-9d45-d59b2d19b4fe|38c2ef97-b437-4dbf-836b-982851408c35",
           ""
@@ -531,10 +523,6 @@
         ],
         [
           "silk_overlap|139855146|85802090|09d6f15b-1c11-49a4-aa12-d00e62767a65|82a985df-01f8-4a49-914c-87ccc2c50bf6",
-          ""
-        ],
-        [
-          "silk_overlap|148561100|83613600|b1d7e41f-5e4c-4080-9a72-2ed369c75bf8|f508908d-cacf-4304-b8ea-5f8eba5449f8",
           ""
         ]
       ],
@@ -1292,6 +1280,12 @@
           "group_by": true,
           "label": "Reference",
           "name": "Reference",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Placement",
+          "name": "Placement",
           "show": true
         },
         {

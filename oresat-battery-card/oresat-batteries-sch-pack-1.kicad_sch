@@ -6,7 +6,7 @@
 	(paper "C")
 	(title_block
 		(title "OreSat Battery Card")
-		(date "2026-11-24")
+		(date "2026-11-30")
 		(rev "4.1")
 		(company "Portland State Aerospace Society")
 	)
@@ -10476,6 +10476,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 502.92 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5334067a-8cdd-4667-b2fa-6e80c56ac8b1")
 		)
@@ -10605,6 +10616,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 365.76 323.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "5f8bf114-6626-43a5-a531-35a87fa61674")
 		)
@@ -10642,7 +10664,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "DMN2053UQ-13"
+		(property "Value" "DMN3028LQ-7"
 			(at 181.61 318.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10664,7 +10686,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMN2053UQ.pdf"
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMN3028LQ.pdf"
 			(at 176.53 316.23 0)
 			(hide yes)
 			(show_name no)
@@ -10675,7 +10697,7 @@
 				)
 			)
 		)
-		(property "Description" "N-Channel 20 V 6.5A (Ta) 800mW (Ta) Surface Mount SOT-23-3"
+		(property "Description" "N-Channel 30 V 6.2A (Ta) 860mW (Ta) Surface Mount SOT-23-3 (TO-236)"
 			(at 176.53 316.23 0)
 			(hide yes)
 			(show_name no)
@@ -10698,7 +10720,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "DPN" "31-DMN2053UQ-13CT-ND"
+		(property "DPN" "31-DMN3028LQ-7CT-ND"
 			(at 176.53 316.23 0)
 			(hide yes)
 			(show_name no)
@@ -10722,7 +10744,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MPN" "DMN2053UQ-13"
+		(property "MPN" "DMN3028LQ-7"
 			(at 176.53 316.23 0)
 			(hide yes)
 			(show_name no)
@@ -10732,6 +10754,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 176.53 316.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -10867,6 +10900,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 337.82 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f255b821-7113-4e16-be64-633434b07677")
 		)
@@ -10994,6 +11038,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 149.86 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -11125,6 +11180,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 179.07 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b58e7fc1-cf29-4f4b-82f8-9aeb71c026cb")
 		)
@@ -11254,6 +11320,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 270.51 142.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a25db965-55a7-4185-80a2-bf8f05f19d58")
 		)
@@ -11326,6 +11403,17 @@
 		)
 		(property "Description" "0.75 mm TH test point; good for scope probes and jumpers"
 			(at 374.65 287.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" ""
+			(at 374.65 287.02 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11461,6 +11549,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 345.44 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1d35116e-1b91-41d2-ab8e-15aac8575682")
 		)
@@ -11588,6 +11687,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 412.75 236.22 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -11799,6 +11909,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 372.11 313.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6c05beab-4720-4d11-a1ae-b18115a45b8a")
 		)
@@ -11846,7 +11967,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "DMN2053UQ-13"
+		(property "Value" "DMN3028LQ-7"
 			(at 152.4 325.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11868,7 +11989,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMN2053UQ.pdf"
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMN3028LQ.pdf"
 			(at 147.32 322.58 0)
 			(hide yes)
 			(show_name no)
@@ -11879,7 +12000,7 @@
 				)
 			)
 		)
-		(property "Description" "N-Channel 20 V 6.5A (Ta) 800mW (Ta) Surface Mount SOT-23-3"
+		(property "Description" "N-Channel 30 V 6.2A (Ta) 860mW (Ta) Surface Mount SOT-23-3 (TO-236)"
 			(at 147.32 322.58 0)
 			(hide yes)
 			(show_name no)
@@ -11902,7 +12023,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "DPN" "31-DMN2053UQ-13CT-ND"
+		(property "DPN" "31-DMN3028LQ-7CT-ND"
 			(at 147.32 322.58 0)
 			(hide yes)
 			(show_name no)
@@ -11926,7 +12047,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MPN" "DMN2053UQ-13"
+		(property "MPN" "DMN3028LQ-7"
 			(at 147.32 322.58 0)
 			(hide yes)
 			(show_name no)
@@ -11936,6 +12057,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 147.32 322.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -12066,6 +12198,17 @@
 				)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 349.25 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d0871d4a-310f-4b54-89b0-c169fb82e487")
 		)
@@ -12138,6 +12281,17 @@
 			)
 		)
 		(property "Description" "0.75 mm TH test point; good for scope probes and jumpers"
+			(at 189.23 289.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" ""
 			(at 189.23 289.56 0)
 			(hide yes)
 			(show_name no)
@@ -12274,6 +12428,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 189.23 304.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5b03c8a7-84c5-4eae-8714-12ad2fe5286b")
 		)
@@ -12346,6 +12511,17 @@
 		)
 		(property "Description" "0.75 mm TH test point; good for scope probes and jumpers"
 			(at 374.65 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" ""
+			(at 374.65 257.81 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12558,6 +12734,17 @@
 				)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 372.11 347.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f3bfe289-cac5-43d4-8149-bc716102c08b")
 		)
@@ -12639,6 +12826,17 @@
 			)
 		)
 		(property "Description" "0.75 mm TH test point; good for scope probes and jumpers"
+			(at 345.44 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" ""
 			(at 345.44 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -12776,6 +12974,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 358.14 344.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "044a7a87-e0b0-4a9f-8e42-f365c7d250ae")
 		)
@@ -12904,6 +13113,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 266.7 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -13035,6 +13255,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" ""
+			(at 359.41 193.04 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "298a2329-b5ed-416b-b048-36197d009f95")
 		)
@@ -13163,6 +13394,17 @@
 				)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 137.16 293.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ac656bc6-4419-4dc7-8c94-2371ecf43794")
 		)
@@ -13235,6 +13477,17 @@
 			)
 		)
 		(property "Description" "0.75 mm TH test point; good for scope probes and jumpers"
+			(at 482.6 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" ""
 			(at 482.6 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -13358,6 +13611,17 @@
 			)
 		)
 		(property "MPN" "1N4151WS-E3-08"
+			(at 388.62 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "SMT"
 			(at 388.62 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -13497,6 +13761,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 208.28 275.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a732e030-07b8-4025-a8db-6ba24457d3be")
 		)
@@ -13622,6 +13897,17 @@
 				)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 316.23 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d6450653-cdf7-473a-82e4-a9d48abe10df")
 		)
@@ -13693,6 +13979,17 @@
 			)
 		)
 		(property "Description" "0.75 mm TH test point; good for scope probes and jumpers"
+			(at 297.18 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" ""
 			(at 297.18 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -13817,6 +14114,17 @@
 			)
 		)
 		(property "DPN" "628-S-8209AAA-T8T1U"
+			(at 208.28 294.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "SMT"
 			(at 208.28 294.64 0)
 			(hide yes)
 			(show_name no)
@@ -13973,6 +14281,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 311.15 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -14170,7 +14489,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "DMN2053UQ-13"
+		(property "Value" "DMN3028LQ-7"
 			(at 144.78 307.848 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14192,7 +14511,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMN2053UQ.pdf"
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMN3028LQ.pdf"
 			(at 139.7 302.26 0)
 			(hide yes)
 			(show_name no)
@@ -14203,7 +14522,7 @@
 				)
 			)
 		)
-		(property "Description" "N-Channel 20 V 6.5A (Ta) 800mW (Ta) Surface Mount SOT-23-3"
+		(property "Description" "N-Channel 30 V 6.2A (Ta) 860mW (Ta) Surface Mount SOT-23-3 (TO-236)"
 			(at 139.7 302.26 0)
 			(hide yes)
 			(show_name no)
@@ -14226,7 +14545,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "DPN" "31-DMN2053UQ-13CT-ND"
+		(property "DPN" "31-DMN3028LQ-7CT-ND"
 			(at 139.7 302.26 0)
 			(hide yes)
 			(show_name no)
@@ -14250,7 +14569,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MPN" "DMN2053UQ-13"
+		(property "MPN" "DMN3028LQ-7"
 			(at 139.7 302.26 0)
 			(hide yes)
 			(show_name no)
@@ -14260,6 +14579,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 139.7 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -14394,6 +14724,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 429.26 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4304aee3-526d-43fe-a488-19142235b016")
 		)
@@ -14466,6 +14807,17 @@
 			)
 		)
 		(property "Description" "0.75 mm TH test point; good for scope probes and jumpers"
+			(at 189.23 294.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" ""
 			(at 189.23 294.64 0)
 			(hide yes)
 			(show_name no)
@@ -14602,6 +14954,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 491.49 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "cd7ca93b-d6dd-4ffd-9719-e6f77d9abfa7")
 		)
@@ -14675,6 +15038,17 @@
 		)
 		(property "Description" "0.75 mm TH test point; good for scope probes and jumpers"
 			(at 238.76 294.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" ""
+			(at 238.76 294.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14808,6 +15182,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 474.98 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -15017,6 +15402,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 314.96 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -15257,6 +15653,17 @@
 				)
 			)
 		)
+		(property "Placement" ""
+			(at 374.65 334.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9c9a4ae1-4673-4930-9cfa-06b58142482c")
 		)
@@ -15381,6 +15788,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 328.93 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -15590,6 +16008,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 247.65 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "17b4014f-67f7-4d54-84ce-97441bd06d50")
 		)
@@ -15720,6 +16149,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 374.65 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f65e88d1-0b46-46a3-b6c3-bca766bfd159")
 		)
@@ -15759,7 +16199,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "DMN2053UQ-13"
+		(property "Value" "DMN3028LQ-7"
 			(at 179.324 303.784 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15781,7 +16221,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMN2053UQ.pdf"
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMN3028LQ.pdf"
 			(at 165.1 307.34 0)
 			(hide yes)
 			(show_name no)
@@ -15792,7 +16232,7 @@
 				)
 			)
 		)
-		(property "Description" "N-Channel 20 V 6.5A (Ta) 800mW (Ta) Surface Mount SOT-23-3"
+		(property "Description" "N-Channel 30 V 6.2A (Ta) 860mW (Ta) Surface Mount SOT-23-3 (TO-236)"
 			(at 165.1 307.34 0)
 			(hide yes)
 			(show_name no)
@@ -15815,7 +16255,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "DPN" "31-DMN2053UQ-13CT-ND"
+		(property "DPN" "31-DMN3028LQ-7CT-ND"
 			(at 165.1 307.34 0)
 			(hide yes)
 			(show_name no)
@@ -15839,7 +16279,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MPN" "DMN2053UQ-13"
+		(property "MPN" "DMN3028LQ-7"
 			(at 165.1 307.34 0)
 			(hide yes)
 			(show_name no)
@@ -15849,6 +16289,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 165.1 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -15985,6 +16436,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 342.9 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -16124,6 +16586,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 317.5 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -16406,6 +16879,17 @@
 				)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 403.86 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "af6c8299-96ed-441c-81f2-c54df940a959")
 		)
@@ -16522,6 +17006,17 @@
 			)
 		)
 		(property "MPN" "N/A"
+			(at 509.27 299.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" ""
 			(at 509.27 299.72 0)
 			(hide yes)
 			(show_name no)
@@ -16650,6 +17145,17 @@
 			)
 		)
 		(property "MFR" "Stackpole Electronics"
+			(at 231.14 289.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "SMT"
 			(at 231.14 289.56 90)
 			(hide yes)
 			(show_name no)
@@ -16789,6 +17295,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 218.44 281.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fa6decc1-51af-4685-b8f0-d6be950061ea")
 		)
@@ -16917,6 +17434,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 430.53 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -17060,6 +17588,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 171.45 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "000c44b6-edcb-45f5-bc78-8ec19a7174bd")
 		)
@@ -17187,6 +17726,17 @@
 				)
 			)
 		)
+		(property "Placement" "Hand"
+			(at 514.35 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f7bc9d72-80a8-478e-8a17-9990baa259e4")
 		)
@@ -17258,6 +17808,17 @@
 			)
 		)
 		(property "Description" "0.75 mm TH test point; good for scope probes and jumpers"
+			(at 403.86 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" ""
 			(at 403.86 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -17472,6 +18033,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 307.34 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9282f305-507c-44c4-a50a-c42adf7ef3be")
 		)
@@ -17544,6 +18116,17 @@
 			)
 		)
 		(property "Description" "0.75 mm TH test point; good for scope probes and jumpers"
+			(at 300.99 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" ""
 			(at 300.99 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -17666,6 +18249,17 @@
 			)
 		)
 		(property "MPN" "1N4151WS-E3-08"
+			(at 350.52 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "SMT"
 			(at 350.52 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -17882,6 +18476,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 365.76 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "35717250-7910-48dc-a8e6-755619224626")
 		)
@@ -18000,6 +18605,17 @@
 			)
 		)
 		(property "MFR" "Stackpole Electronics"
+			(at 231.14 294.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "SMT"
 			(at 231.14 294.64 90)
 			(hide yes)
 			(show_name no)
@@ -18139,6 +18755,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 374.65 367.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "de685969-c7b3-42a2-86fd-c1eec53db862")
 		)
@@ -18266,6 +18893,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 308.61 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -18463,6 +19101,17 @@
 			)
 		)
 		(property "MFR" "Stackpole Electronics"
+			(at 162.56 298.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "SMT"
 			(at 162.56 298.45 0)
 			(hide yes)
 			(show_name no)
@@ -18679,6 +19328,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 341.63 347.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "74f891e0-5f4b-4df6-a2cc-79ea3afed5f2")
 		)
@@ -18807,6 +19467,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 231.14 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -18938,6 +19609,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "Hand"
+			(at 374.65 328.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "0a3aaaa8-608d-489b-abba-96f387c48bf8")
 		)
@@ -19053,6 +19735,17 @@
 			)
 		)
 		(property "MPN" "197-103LAG-A01"
+			(at 480.06 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "Hand"
 			(at 480.06 300.99 0)
 			(hide yes)
 			(show_name no)
@@ -19182,6 +19875,17 @@
 		)
 		(property "DPN" "296-TPS259830ONRGERCT-ND"
 			(at 352.806 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 332.74 162.56 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19350,6 +20054,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 359.41 302.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8a204337-1744-4aac-983e-f00e87596322")
 		)
@@ -19482,6 +20197,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 372.11 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3d2f8d31-a1f5-4ff6-a59f-8f1f3ce5aca2")
 		)
@@ -19563,6 +20289,17 @@
 			)
 		)
 		(property "Description" "0.75 mm TH test point; good for scope probes and jumpers"
+			(at 300.99 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" ""
 			(at 300.99 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -19702,6 +20439,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 406.4 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "15f22250-0fe2-4e4d-908f-6208347d96ed")
 		)
@@ -19838,6 +20586,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 410.21 152.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -19998,6 +20757,17 @@
 				)
 			)
 		)
+		(property "Placement" ""
+			(at 297.18 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1d11285d-74bc-40bd-a287-25a9097aff35")
 		)
@@ -20125,6 +20895,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 363.22 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bc8cfe92-c74a-452f-ab32-cd81e4948114")
 		)
@@ -20200,6 +20981,17 @@
 		)
 		(property "Description" "0.75 mm TH test point; good for scope probes and jumpers"
 			(at 374.65 321.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" ""
+			(at 374.65 321.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20333,6 +21125,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 322.58 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -20472,6 +21275,17 @@
 				)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 129.54 281.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "84530b8a-4321-47e7-927f-9d3a90ffa70f")
 		)
@@ -20545,6 +21359,17 @@
 		)
 		(property "Description" "0.75 mm TH test point; good for scope probes and jumpers"
 			(at 238.76 289.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" ""
+			(at 238.76 289.56 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20680,6 +21505,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 445.77 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "78590bf5-bc6b-4505-9744-8a870d76cad8")
 		)
@@ -20807,6 +21643,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 273.05 207.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -20939,6 +21786,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 140.97 328.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9712e45e-bb13-4224-af9c-83192070babd")
 		)
@@ -21011,6 +21869,17 @@
 			)
 		)
 		(property "Description" "0.75 mm TH test point; good for scope probes and jumpers"
+			(at 336.55 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" ""
 			(at 336.55 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -21168,6 +22037,17 @@
 			)
 		)
 		(property "Description" "0.75 mm TH test point; good for scope probes and jumpers"
+			(at 426.72 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" ""
 			(at 426.72 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -21382,6 +22262,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 381 347.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "08ce0b4e-6464-43aa-8bda-730c4bf8b4ee")
 		)
@@ -21454,6 +22345,17 @@
 		)
 		(property "Description" "0.75 mm TH test point; good for scope probes and jumpers"
 			(at 374.65 374.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" ""
+			(at 374.65 374.65 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21587,6 +22489,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 459.74 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -21834,6 +22747,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 294.64 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "604f3a05-a1b5-4180-bf5d-5bb8f007603a")
 		)
@@ -21906,6 +22830,17 @@
 		)
 		(property "Description" "0.75 mm TH test point; good for scope probes and jumpers"
 			(at 374.65 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" ""
+			(at 374.65 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22043,6 +22978,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 363.22 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2ec9bc42-ef67-4972-8b49-30f5080916bd")
 		)
@@ -22175,6 +23121,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 412.75 271.78 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3ef948a9-a73c-4cc0-b901-e333e58675ef")
 		)
@@ -22302,6 +23259,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 422.91 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -22433,6 +23401,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 284.48 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c9cace13-0363-4ea7-9117-639a0a87e242")
 		)
@@ -22560,6 +23539,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 290.83 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -22692,6 +23682,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 317.5 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "cf327e98-b93a-4094-ac15-2b9382fdd243")
 		)
@@ -22819,6 +23820,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 359.41 238.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -22950,6 +23962,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 485.14 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6e60001f-4ba6-4c4e-bf0d-082ef247e896")
 		)
@@ -23067,6 +24090,17 @@
 			)
 		)
 		(property "DPN" "628-S-8209AAA-T8T1U"
+			(at 266.7 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "SMT"
 			(at 266.7 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -23224,6 +24258,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 381 194.31 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "3a7fa5c5-11b7-4529-8162-2ed6c88a1503")
 		)
@@ -23340,6 +24385,17 @@
 			)
 		)
 		(property "MPN" "1N4151WS-E3-08"
+			(at 341.63 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" ""
 			(at 341.63 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -23477,6 +24533,17 @@
 				)
 			)
 		)
+		(property "Placement" ""
+			(at 485.14 299.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b6e04591-61cc-452e-9185-0c8e955fe905")
 		)
@@ -23549,6 +24616,17 @@
 		)
 		(property "Description" "0.75 mm TH test point; good for scope probes and jumpers"
 			(at 374.65 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" ""
+			(at 374.65 189.23 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23686,6 +24764,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 406.4 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -23826,6 +24915,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 365.76 344.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "fee1abf0-96f9-4a6f-b652-958104e7db2f")
 		)
@@ -23898,6 +24998,17 @@
 			)
 		)
 		(property "Description" "0.75 mm TH test point; good for scope probes and jumpers"
+			(at 422.91 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" ""
 			(at 422.91 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -24034,6 +25145,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 422.91 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ec3759bf-ef68-4491-acff-8905a5a4979a")
 		)
@@ -24106,6 +25228,17 @@
 			)
 		)
 		(property "Description" "0.75 mm TH test point; good for scope probes and jumpers"
+			(at 302.26 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" ""
 			(at 302.26 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -24240,6 +25373,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "Hand"
+			(at 374.65 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"

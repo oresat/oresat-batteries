@@ -63,7 +63,7 @@ one for negative battery disconnect.
 
 - 4 layer board
 - Bounding box is 99.8 x 94.6 mm
-- Board thickness is 1.59 mm
+- Board thickness is ~1.6 mm (~ 0.063 in)
 
 ## Board Requirements
 
@@ -97,6 +97,7 @@ one for negative battery disconnect.
 - Outside copper layers is 1 oz Cu after plating (0.043 mm / 1.7 mil)
 - Inside copper layers are 0.5 oz Cu (0.018 mm / 0.7 mil)
 - There are no requirements on the prepreg or core of this four layer stackup.
+   - Recommended but not required stackup is [OSH Park 4 layer stackup](https://docs.oshpark.com/services/four-layer/).
 - Board Surface treatment should be ENIG, althogh immersion Silver is acceptable.
 - White silkscreen on top and bottom surface
 - Taiyo PSR-4000 or equivalent soldermask on top and bottom, no requirements for color.
@@ -136,16 +137,22 @@ one for negative battery disconnect.
 
 ## Assembly Info
 
-- All PnP assembled components are on the top side of the board.
 - This PCBA uses both surface mount (SMT) and through-hole (THT) components.
+- All SMT assembled components are on the top side of the board.
+- "Placement" column in BOM is:
+    - "SMT" - Surface mount technology (SMT) by hand or with PnP machine.
+    - "TH" - Through hole component
+    - "Hand" - Hand placed according to a specific SOP, usually after SMT and TH assembly.
 
 ## Assembly Requirements
 
 - Assemble to IPC Class 2 or better
 - Bake components that are not moisture sealed to appropriate levels as required.
-- Any solder paste (leaded or RoHS) is acceptable. RoHS solder is slightly preferred.
-- Any no-clean or aqueous wash flux is acceptable.
+- Solder paste MUST be leaded.
+- Aqueous flux and wash strongly preferred.
+   - Clean to NASA Standard "Visibly Clean (VC)": No particles or residues are visible to the naked eye.
 - No conformal coating.
+- Ship in antistatic protective bag
 
 ## Component Specific Assembly Information
 
@@ -170,8 +177,8 @@ one for negative battery disconnect.
 
 | Filename                 | Notes                                            |
 | ------------------------ | ------------------------------------------------ |
-| PROJECT-NAME-B_Paste.gbr | RS274X file for top/front solder paste stencil   |
-| PROJECT-NAME-F_Paste.gbr | RS274X file for bottom/back solder paste stencil |
+| PROJECT-NAME-F_Paste.gbr | RS274X file for top/front solder paste stencil   |
+| PROJECT-NAME-B_Paste.gbr | RS274X file for bottom/back solder paste stencil |
 
 ### Mounting/Placement Location
 

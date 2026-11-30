@@ -6,7 +6,7 @@
 	(paper "B")
 	(title_block
 		(title "OreSat Battery Card")
-		(date "2026-11-24")
+		(date "2026-11-30")
 		(rev "4.1")
 		(company "Portland State Aerospace Society")
 	)
@@ -9936,6 +9936,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 166.37 176.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a0c655ff-0ac5-4b35-b1f0-eacf49e20316")
 		)
@@ -10061,6 +10072,17 @@
 				)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 243.84 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f11cc6fc-72b7-46c9-b88a-8b31342f17a5")
 		)
@@ -10176,6 +10198,17 @@
 			)
 		)
 		(property "DPN" "399-6856-1-ND"
+			(at 292.1 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "SMT"
 			(at 292.1 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -10313,6 +10346,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 135.89 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -10598,6 +10642,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 151.13 176.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ece7b258-f4e6-481b-af0a-aa2af0439a35")
 		)
@@ -10714,6 +10769,17 @@
 			)
 		)
 		(property "DPN" "490-GRT188C71E225KE13DCT-ND"
+			(at 207.01 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "SMT"
 			(at 207.01 127 0)
 			(hide yes)
 			(show_name no)
@@ -10918,6 +10984,17 @@
 			)
 		)
 		(property "DPN" "490-GRT188R71E105KE13DCT-ND"
+			(at 196.85 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "SMT"
 			(at 196.85 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -11164,6 +11241,17 @@
 				)
 			)
 		)
+		(property "Placement" ""
+			(at 121.92 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "99e9e5ba-37fc-4822-9009-15db0c775d40")
 		)
@@ -11366,6 +11454,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 173.99 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -11575,6 +11674,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 106.68 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "52bc70ec-45d7-4bd2-af2d-bb08fae3cdb5")
 		)
@@ -11701,6 +11811,17 @@
 				)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 236.22 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "26b6a104-c93e-42f4-b709-c0b9a63a9c81")
 		)
@@ -11774,6 +11895,17 @@
 		)
 		(property "Description" "0.75 mm TH test point; good for scope probes and jumpers"
 			(at 280.67 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" ""
+			(at 280.67 193.04 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12140,6 +12272,17 @@
 				)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 292.1 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "25fea2a1-bace-4e36-92c1-c9c004aaf9af")
 		)
@@ -12256,6 +12399,17 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT10K0"
+			(at 302.26 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "SMT"
 			(at 302.26 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -12473,6 +12627,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 135.89 176.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "040dfff5-c382-41b0-884e-a67911ea747d")
 		)
@@ -12598,6 +12763,17 @@
 				)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 223.52 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d2fb56d4-4fff-4f26-a5f2-a3733a5f7265")
 		)
@@ -12713,6 +12889,17 @@
 			)
 		)
 		(property "DPN" "771-MCXN947VKLT"
+			(at 74.93 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "SMT"
 			(at 74.93 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -13309,6 +13496,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 173.99 176.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "0cadc273-01fb-438f-b6dc-2f5677989bc9")
 		)
@@ -13425,6 +13623,17 @@
 			)
 		)
 		(property "DPN" "490-GRT21BC71E475KE13LCT-ND"
+			(at 228.6 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "SMT"
 			(at 228.6 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -13564,6 +13773,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 158.75 176.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "000c075c-f3e7-42a9-9324-716167bea7c2")
 		)
@@ -13680,6 +13900,17 @@
 			)
 		)
 		(property "DPN" "771-MCXN947VKLT"
+			(at 74.93 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "SMT"
 			(at 74.93 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -14120,6 +14351,17 @@
 				)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 109.22 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "e888af64-f65d-459d-909d-885b53f8080f")
 		)
@@ -14164,7 +14406,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "DMN2053UQ-13"
+		(property "Value" "DMN3028LQ-7"
 			(at 299.72 226.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14186,7 +14428,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMN2053UQ.pdf"
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMN3028LQ.pdf"
 			(at 304.8 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -14197,7 +14439,7 @@
 				)
 			)
 		)
-		(property "Description" "N-Channel 20 V 6.5A (Ta) 800mW (Ta) Surface Mount SOT-23-3"
+		(property "Description" "N-Channel 30 V 6.2A (Ta) 860mW (Ta) Surface Mount SOT-23-3 (TO-236)"
 			(at 304.8 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -14220,7 +14462,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "DPN" "31-DMN2053UQ-13CT-ND"
+		(property "DPN" "31-DMN3028LQ-7CT-ND"
 			(at 304.8 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -14244,7 +14486,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MPN" "DMN2053UQ-13"
+		(property "MPN" "DMN3028LQ-7"
 			(at 304.8 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -14254,6 +14496,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 304.8 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -14332,6 +14585,17 @@
 		)
 		(property "Description" "0.75 mm TH test point; good for scope probes and jumpers"
 			(at 109.22 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" ""
+			(at 109.22 50.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14530,6 +14794,17 @@
 			)
 		)
 		(property "DPN" "1934-1472-1-ND"
+			(at 196.85 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "SMT"
 			(at 196.85 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -14745,6 +15020,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 280.67 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -15187,6 +15473,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 163.83 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "547134b3-525e-4544-819f-3cd48ba0bf79")
 		)
@@ -15330,6 +15627,17 @@
 				)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 259.08 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a068fa0a-da3a-4033-a25d-7f65f0719e92")
 		)
@@ -15446,6 +15754,17 @@
 			)
 		)
 		(property "DPN" "399-15924-1-ND"
+			(at 101.6 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "SMT"
 			(at 101.6 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -15581,6 +15900,17 @@
 				)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 118.11 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a274eb4b-ee8e-4b4b-b4cb-e57f2dd6275d")
 		)
@@ -15696,6 +16026,17 @@
 			)
 		)
 		(property "DPN" "399-6856-1-ND"
+			(at 236.22 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "SMT"
 			(at 236.22 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -15914,6 +16255,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 107.95 182.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "23da5db7-0a1b-4b5f-bb71-4f5d5988d6b6")
 		)
@@ -16030,6 +16382,17 @@
 			)
 		)
 		(property "DPN" "771-MCXN947VKLT"
+			(at 76.2 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "SMT"
 			(at 76.2 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -16476,6 +16839,17 @@
 				)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 266.7 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "9a6c9818-ab01-4db6-9033-127519a2e47c")
 		)
@@ -16680,6 +17054,17 @@
 				)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 311.15 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1c89a78a-9f1f-428c-9c1c-50276208ef63")
 		)
@@ -16796,6 +17181,17 @@
 			)
 		)
 		(property "DPN" "771-MCXN947VKLT"
+			(at 259.08 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "SMT"
 			(at 259.08 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -17468,6 +17864,17 @@
 				)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 283.21 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "63365afc-6ddd-4e1e-89bf-0cb6575b7a88")
 		)
@@ -17662,6 +18069,17 @@
 			)
 		)
 		(property "DPN" "771-MCXN947VKLT"
+			(at 238.76 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "SMT"
 			(at 238.76 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -18104,6 +18522,17 @@
 				)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 227.33 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ff87003f-44b1-4e74-abfb-06913594860f")
 		)
@@ -18307,6 +18736,17 @@
 				)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 274.32 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "49e62a5e-b523-4012-8cde-849a720b9e28")
 		)
@@ -18379,6 +18819,17 @@
 			)
 		)
 		(property "Description" "0.75 mm TH test point; good for scope probes and jumpers"
+			(at 121.92 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" ""
 			(at 121.92 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -18579,6 +19030,17 @@
 			)
 		)
 		(property "DPN" "399-6856-1-ND"
+			(at 251.46 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "SMT"
 			(at 251.46 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -18791,6 +19253,17 @@
 				)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 373.38 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "2ced6bed-0fff-4b37-b7d9-10abfde9c7ab")
 		)
@@ -18982,6 +19455,17 @@
 			)
 		)
 		(property "Description" "0.75 mm TH test point; good for scope probes and jumpers"
+			(at 276.86 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" ""
 			(at 276.86 212.09 0)
 			(hide yes)
 			(show_name no)
@@ -19189,6 +19673,17 @@
 				)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 227.33 130.81 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "087db0c9-cd77-4784-b13d-526ea5ce9400")
 		)
@@ -19321,6 +19816,17 @@
 		)
 		(property "Sim.Pins" "1=K 2=A"
 			(at 135.89 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 135.89 80.01 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19687,6 +20193,17 @@
 				)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 228.6 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e8ef9cb8-9bf8-4095-8765-ce7be77ca445")
 		)
@@ -19759,6 +20276,17 @@
 		)
 		(property "Description" "0.75 mm TH test point; good for scope probes and jumpers"
 			(at 287.02 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" ""
+			(at 287.02 64.77 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19915,6 +20443,17 @@
 		)
 		(property "Description" "0.75 mm TH test point; good for scope probes and jumpers"
 			(at 283.21 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" ""
+			(at 283.21 193.04 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20128,6 +20667,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 111.76 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2e55e517-4430-42e4-89c3-9e86d37b8dea")
 		)
@@ -20320,6 +20870,17 @@
 			)
 		)
 		(property "DPN" "771-MCXN947VKLT"
+			(at 74.93 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "SMT"
 			(at 74.93 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -20717,6 +21278,17 @@
 				)
 			)
 		)
+		(property "Placement" ""
+			(at 106.68 157.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a4fbcceb-d31b-4f17-ac74-5c0c45585f57")
 		)
@@ -20841,6 +21413,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Placement" "SMT"
+			(at 283.21 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -20969,6 +21552,17 @@
 				)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 292.1 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e0ff992c-9309-47cf-b3eb-91c7cc1e7c45")
 		)
@@ -21084,6 +21678,17 @@
 			)
 		)
 		(property "DPN" "771-MCXN947VKLT"
+			(at 74.93 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "SMT"
 			(at 74.93 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -21606,6 +22211,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Placement" "SMT"
+			(at 143.51 176.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7e65b890-b808-41d7-833b-9c10a4c84962")
 		)
@@ -21836,6 +22452,17 @@
 		)
 		(property "Description" "0.75 mm TH test point; good for scope probes and jumpers"
 			(at 360.68 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" ""
+			(at 360.68 213.36 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
