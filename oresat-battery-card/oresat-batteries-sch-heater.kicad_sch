@@ -4944,6 +4944,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 226.06 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a9f75bfa-8837-451b-9ef3-9304a81e43ec")
 		)
@@ -5084,6 +5095,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 302.26 139.7 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "0c138870-70d7-4291-9606-c5cee4d81254")
 		)
@@ -5155,7 +5177,7 @@
 				)
 			)
 		)
-		(property "Description" "Mosfet Array 20V 2A 600mW Surface Mount SOT-26"
+		(property "Description" "Mosfet Array 2 P-Channel (Dual) 20V 2A 600mW Surface Mount SOT-26"
 			(at 240.03 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -5188,7 +5210,7 @@
 				)
 			)
 		)
-		(property "MFR" "Diodes Incorporated"
+		(property "MFR" "Diodes Inc"
 			(at 240.03 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -5211,6 +5233,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 240.03 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 240.03 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -5370,6 +5403,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 199.39 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a5a7efb0-c176-43b6-8a2f-e6d5d303f38a")
 		)
@@ -5500,6 +5544,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 226.06 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 226.06 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -5654,6 +5709,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 189.23 170.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4c9df35a-b907-417a-beeb-84ca4e2b148e")
 		)
@@ -5791,6 +5857,17 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 287.02 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "62156e8f-f1ca-4fd4-8f37-9bb2221cb591")
 		)
@@ -5918,6 +5995,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 302.26 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 302.26 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6066,6 +6154,17 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 266.7 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c544aa95-4f3a-4f0e-96d6-497d4ee535a0")
 		)
@@ -6203,6 +6302,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 302.26 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e54a83e8-c414-4471-ab84-715758317422")
 		)
@@ -6330,6 +6440,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 233.68 139.7 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 233.68 139.7 90)
 			(hide yes)
 			(show_name no)
@@ -6481,6 +6602,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 227.33 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "bc721078-7e42-48ce-a017-6f33715cefb1")
 		)
@@ -6612,6 +6744,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 166.37 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 166.37 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -6763,6 +6906,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 295.91 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bf8a3331-393a-4024-bc0e-4addcf084c78")
 		)
@@ -6889,6 +7043,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 199.39 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 199.39 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -7043,6 +7208,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 295.91 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e9dcef69-a9db-4ca9-a21d-684e75b839e6")
 		)
@@ -7115,7 +7291,7 @@
 				)
 			)
 		)
-		(property "Description" "Mosfet Array 20V 2A 600mW Surface Mount SOT-26"
+		(property "Description" "Mosfet Array 2 P-Channel (Dual) 20V 2A 600mW Surface Mount SOT-26"
 			(at 311.15 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -7148,7 +7324,7 @@
 				)
 			)
 		)
-		(property "MFR" "Diodes Incorporated"
+		(property "MFR" "Diodes Inc"
 			(at 311.15 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -7171,6 +7347,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 311.15 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 311.15 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -7408,6 +7595,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 295.91 139.7 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a904f071-8dab-411c-ab95-7703e3c53671")
 		)
@@ -7535,6 +7733,17 @@
 			)
 		)
 		(property "Placement" "Hand"
+			(at 261.62 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "N"
 			(at 261.62 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -7682,6 +7891,17 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 287.02 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c2b59db6-d5f7-4122-9b13-305d60386ad7")
 		)
@@ -7810,6 +8030,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 227.33 125.73 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 227.33 125.73 90)
 			(hide yes)
 			(show_name no)
@@ -7970,7 +8201,7 @@
 				)
 			)
 		)
-		(property "Description" "Mosfet Array 20V 2A 600mW Surface Mount SOT-26"
+		(property "Description" "Mosfet Array 2 P-Channel (Dual) 20V 2A 600mW Surface Mount SOT-26"
 			(at 311.15 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -8003,7 +8234,7 @@
 				)
 			)
 		)
-		(property "MFR" "Diodes Incorporated"
+		(property "MFR" "Diodes Inc"
 			(at 311.15 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -8026,6 +8257,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 311.15 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 311.15 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -8253,6 +8495,17 @@
 			)
 		)
 		(property "Placement" "Hand"
+			(at 292.1 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "N"
 			(at 292.1 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -8557,6 +8810,17 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 266.7 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "295e168e-15bc-47ec-80be-555ec7267d48")
 		)
@@ -8685,6 +8949,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 189.23 163.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 189.23 163.83 90)
 			(hide yes)
 			(show_name no)
@@ -8825,6 +9100,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 233.68 125.73 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 233.68 125.73 90)
 			(hide yes)
 			(show_name no)
@@ -8976,6 +9262,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 189.23 154.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e68704ec-a425-4af5-ac9e-2d23752ea6ef")
 		)
@@ -9117,6 +9414,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 233.68 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "18323173-2c86-4a7c-838c-052a51829a0f")
 		)
@@ -9189,7 +9497,7 @@
 				)
 			)
 		)
-		(property "Description" "Mosfet Array 20V 2A 600mW Surface Mount SOT-26"
+		(property "Description" "Mosfet Array 2 P-Channel (Dual) 20V 2A 600mW Surface Mount SOT-26"
 			(at 240.03 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -9222,7 +9530,7 @@
 				)
 			)
 		)
-		(property "MFR" "Diodes Incorporated"
+		(property "MFR" "Diodes Inc"
 			(at 240.03 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -9245,6 +9553,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 240.03 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 240.03 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -9408,6 +9727,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 171.45 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "92b279bc-afbe-4185-8239-9becebd759b0")
 		)
@@ -9535,6 +9865,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 227.33 139.7 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 227.33 139.7 90)
 			(hide yes)
 			(show_name no)
@@ -9676,6 +10017,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 189.23 161.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 189.23 161.29 90)
 			(hide yes)
 			(show_name no)

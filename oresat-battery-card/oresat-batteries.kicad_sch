@@ -4438,6 +4438,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 124.46 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cac530d8-722e-4e5a-aed3-cf4d8213c079")
 		)
@@ -4461,7 +4472,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "0c48a38a-6587-4d1a-b10a-7e682a49eafe")
 		(property "Reference" "SW1"
@@ -4564,6 +4575,17 @@
 			)
 		)
 		(property "Placement" "Hand"
+			(at 158.75 217.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "N"
 			(at 158.75 217.17 90)
 			(hide yes)
 			(show_name no)
@@ -4714,6 +4736,17 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 63.5 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "oresat-batteries"
 				(path "/d5070776-2522-4f7b-9d31-10770161e48a"
@@ -4809,7 +4842,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "3e27d04d-cacf-4562-998e-9370abbe2ef2")
 		(property "Reference" "SW3"
@@ -4922,6 +4955,17 @@
 				)
 			)
 		)
+		(property "Shared" "N"
+			(at 280.67 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "C"
 			(uuid "f986c6d0-7f78-40c8-abd1-1a7c62ecc144")
 		)
@@ -5005,6 +5049,17 @@
 			)
 		)
 		(property "Placement" ""
+			(at 80.01 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" ""
 			(at 80.01 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -5255,6 +5310,17 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 64.77 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "oresat-batteries"
 				(path "/d5070776-2522-4f7b-9d31-10770161e48a"
@@ -5272,7 +5338,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "5600e4c2-ec20-40d3-9b26-4679d8296948")
 		(property "Reference" "SW4"
@@ -5375,6 +5441,17 @@
 			)
 		)
 		(property "Placement" "Hand"
+			(at 232.41 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "N"
 			(at 232.41 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -5636,6 +5713,17 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 101.6 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9326ab1d-d004-40e8-8468-d19be0cb8f90")
 		)
@@ -5800,6 +5888,17 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 46.99 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "oresat-batteries"
 				(path "/d5070776-2522-4f7b-9d31-10770161e48a"
@@ -5922,6 +6021,17 @@
 			)
 		)
 		(property "Placement" "TH"
+			(at 86.36 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 86.36 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -6261,6 +6371,17 @@
 				)
 			)
 		)
+		(property "Shared" "N"
+			(at 120.65 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "0130367c-032c-466b-98de-63e3a0b6b99b")
 		)
@@ -6343,6 +6464,17 @@
 			)
 		)
 		(property "Placement" ""
+			(at 143.51 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" ""
 			(at 143.51 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -6450,7 +6582,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "f6a0a841-0a30-4888-a6e3-30847795067a")
 		(property "Reference" "SW2"
@@ -6553,6 +6685,17 @@
 			)
 		)
 		(property "Placement" "Hand"
+			(at 180.34 217.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "N"
 			(at 180.34 217.17 90)
 			(hide yes)
 			(show_name no)

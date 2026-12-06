@@ -9947,6 +9947,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 166.37 176.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a0c655ff-0ac5-4b35-b1f0-eacf49e20316")
 		)
@@ -10073,6 +10084,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 243.84 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 243.84 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -10219,6 +10241,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 292.1 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7e15365a-11bc-471c-a5a6-8ff1f4db670d")
 		)
@@ -10349,6 +10382,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 135.89 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 135.89 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -10653,6 +10697,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 151.13 176.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ece7b258-f4e6-481b-af0a-aa2af0439a35")
 		)
@@ -10780,6 +10835,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 207.01 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 207.01 127 0)
 			(hide yes)
 			(show_name no)
@@ -10995,6 +11061,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 196.85 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 196.85 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -11252,6 +11329,17 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 121.92 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "99e9e5ba-37fc-4822-9009-15db0c775d40")
 		)
@@ -11457,6 +11545,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 173.99 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 173.99 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -11685,6 +11784,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 106.68 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "52bc70ec-45d7-4bd2-af2d-bb08fae3cdb5")
 		)
@@ -11822,6 +11932,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 236.22 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "26b6a104-c93e-42f4-b709-c0b9a63a9c81")
 		)
@@ -11905,6 +12026,17 @@
 			)
 		)
 		(property "Placement" ""
+			(at 280.67 193.04 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" ""
 			(at 280.67 193.04 90)
 			(hide yes)
 			(show_name no)
@@ -12283,6 +12415,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 292.1 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "25fea2a1-bace-4e36-92c1-c9c004aaf9af")
 		)
@@ -12410,6 +12553,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 302.26 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 302.26 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -12638,6 +12792,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 135.89 176.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "040dfff5-c382-41b0-884e-a67911ea747d")
 		)
@@ -12774,6 +12939,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 223.52 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d2fb56d4-4fff-4f26-a5f2-a3733a5f7265")
 		)
@@ -12900,6 +13076,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 74.93 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 74.93 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -13507,6 +13694,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 173.99 176.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "0cadc273-01fb-438f-b6dc-2f5677989bc9")
 		)
@@ -13634,6 +13832,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 228.6 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 228.6 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -13784,6 +13993,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 158.75 176.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "000c075c-f3e7-42a9-9324-716167bea7c2")
 		)
@@ -13911,6 +14131,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 74.93 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 74.93 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -14362,6 +14593,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 109.22 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "e888af64-f65d-459d-909d-885b53f8080f")
 		)
@@ -14509,6 +14751,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 304.8 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d90651c2-1597-4992-aaa8-fea8d16295c7")
 		)
@@ -14595,6 +14848,17 @@
 			)
 		)
 		(property "Placement" ""
+			(at 109.22 50.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" ""
 			(at 109.22 50.8 90)
 			(hide yes)
 			(show_name no)
@@ -14815,6 +15079,17 @@
 				)
 			)
 		)
+		(property "Shared" "N"
+			(at 196.85 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4ef9c50f-3fed-4491-a10c-b06f69f4abe8")
 		)
@@ -15023,6 +15298,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 280.67 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 280.67 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -15484,6 +15770,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 163.83 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "547134b3-525e-4544-819f-3cd48ba0bf79")
 		)
@@ -15638,6 +15935,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 259.08 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a068fa0a-da3a-4033-a25d-7f65f0719e92")
 		)
@@ -15765,6 +16073,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 101.6 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 101.6 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -15911,6 +16230,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 118.11 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a274eb4b-ee8e-4b4b-b4cb-e57f2dd6275d")
 		)
@@ -16037,6 +16367,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 236.22 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 236.22 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -16266,6 +16607,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 107.95 182.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "23da5db7-0a1b-4b5f-bb71-4f5d5988d6b6")
 		)
@@ -16393,6 +16745,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 76.2 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 76.2 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -16850,6 +17213,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 266.7 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "9a6c9818-ab01-4db6-9033-127519a2e47c")
 		)
@@ -17065,6 +17439,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 311.15 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1c89a78a-9f1f-428c-9c1c-50276208ef63")
 		)
@@ -17192,6 +17577,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 259.08 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 259.08 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -17875,6 +18271,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 283.21 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "63365afc-6ddd-4e1e-89bf-0cb6575b7a88")
 		)
@@ -18080,6 +18487,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 238.76 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 238.76 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -18533,6 +18951,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 227.33 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ff87003f-44b1-4e74-abfb-06913594860f")
 		)
@@ -18747,6 +19176,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 274.32 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "49e62a5e-b523-4012-8cde-849a720b9e28")
 		)
@@ -18830,6 +19270,17 @@
 			)
 		)
 		(property "Placement" ""
+			(at 121.92 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" ""
 			(at 121.92 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -19041,6 +19492,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 251.46 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 251.46 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -19264,6 +19726,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 373.38 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "2ced6bed-0fff-4b37-b7d9-10abfde9c7ab")
 		)
@@ -19466,6 +19939,17 @@
 			)
 		)
 		(property "Placement" ""
+			(at 276.86 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" ""
 			(at 276.86 212.09 0)
 			(hide yes)
 			(show_name no)
@@ -19684,6 +20168,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 227.33 130.81 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "087db0c9-cd77-4784-b13d-526ea5ce9400")
 		)
@@ -19826,6 +20321,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 135.89 80.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 135.89 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -20204,6 +20710,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 228.6 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e8ef9cb8-9bf8-4095-8765-ce7be77ca445")
 		)
@@ -20286,6 +20803,17 @@
 			)
 		)
 		(property "Placement" ""
+			(at 287.02 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" ""
 			(at 287.02 64.77 90)
 			(hide yes)
 			(show_name no)
@@ -20453,6 +20981,17 @@
 			)
 		)
 		(property "Placement" ""
+			(at 283.21 193.04 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" ""
 			(at 283.21 193.04 90)
 			(hide yes)
 			(show_name no)
@@ -20678,6 +21217,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 111.76 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2e55e517-4430-42e4-89c3-9e86d37b8dea")
 		)
@@ -20881,6 +21431,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 74.93 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 74.93 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -21289,6 +21850,17 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 106.68 157.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a4fbcceb-d31b-4f17-ac74-5c0c45585f57")
 		)
@@ -21416,6 +21988,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 283.21 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 283.21 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -21563,6 +22146,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 292.1 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e0ff992c-9309-47cf-b3eb-91c7cc1e7c45")
 		)
@@ -21689,6 +22283,17 @@
 			)
 		)
 		(property "Placement" "SMT"
+			(at 74.93 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" "Y"
 			(at 74.93 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -22222,6 +22827,17 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 143.51 176.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7e65b890-b808-41d7-833b-9c10a4c84962")
 		)
@@ -22462,6 +23078,17 @@
 			)
 		)
 		(property "Placement" ""
+			(at 360.68 213.36 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shared" ""
 			(at 360.68 213.36 90)
 			(hide yes)
 			(show_name no)

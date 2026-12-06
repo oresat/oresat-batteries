@@ -287,6 +287,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fc117f28-ed5e-43e9-b520-0fa3fea2efb7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/68810e50-deab-400a-9111-d6e77020ca2b/2b378652-9f57-438c-aa06-4547dbe61c33")
 		(sheetname "/Heaters/")
 		(sheetfile "oresat-batteries-sch-heater.kicad_sch")
@@ -724,6 +737,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "60d1e4a4-00de-4b17-9f0a-6602b9abedae")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/f3c587f3-4155-4850-99fd-941f5cbf914a")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -983,6 +1009,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "60059171-993d-4686-a396-1057370e0ce6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c13e7cab-7c58-494d-966a-9fdc0cf4aa8a")
 			(effects
 				(font
 					(size 1 1)
@@ -1250,6 +1289,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1b0fe493-fbec-4232-9365-3311a2575f4d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7d464545-6750-4aed-953c-a47f6a951184")
 			(effects
 				(font
 					(size 1 1)
@@ -1624,6 +1676,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1881dc41-2256-42f9-9c25-836aea47e4c3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/5bdd8d6b-2412-4c1b-bfbc-0899a9f02a17")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -1890,6 +1955,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "76197a21-1e97-47e7-9719-276913c6bb3f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/b4ac42eb-a5c8-412e-a77d-a44b2109e5c2")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -2148,6 +2226,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0d803ea3-8fb4-4219-a0a2-528629193dad")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "N"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "86453ed0-3f1c-4fca-a5fe-2d52619f75b5")
 			(effects
 				(font
 					(size 1 1)
@@ -2763,6 +2854,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6fd86104-3360-49f9-b180-befb103bd4ec")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/e377ea1c-fae7-43d7-81c7-12baa7f8d0ac")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -3022,6 +3126,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "63f410c6-d8b6-43ce-93fe-97b1568e4a6a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ed0b802a-d2e3-4689-9949-85a58d99590d")
 			(effects
 				(font
 					(size 1 1)
@@ -3295,6 +3412,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "943a0ce1-6824-47a5-92f4-592c7e90964f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/058a5bfd-a8a7-41c2-811b-be29bf7a8607")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -3554,6 +3684,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e096ca2a-19b0-411a-87b0-c381d4ebf463")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "37b96901-edf9-4e0d-99e3-956774482e07")
 			(effects
 				(font
 					(size 1 1)
@@ -3827,6 +3970,19 @@
 				)
 			)
 		)
+		(property "Shared" "N"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "60c5346f-13dd-4ff8-9530-58e7a394b22e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/c80d2a28-9b39-4149-81cc-51ad8564a7ff")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -4085,6 +4241,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "df45712c-91c5-4d19-9987-71f7e277016e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "548f0e94-79ec-42c6-9fe4-687fd8a6294b")
 			(effects
 				(font
 					(size 1 1)
@@ -4372,6 +4541,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "106c2226-9b83-4168-9342-fc0f983eda21")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/a7565252-f421-4426-a941-29c2358537e8")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
 		(sheetfile "oresat-batteries-sch-pack-1.kicad_sch")
@@ -4530,6 +4712,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "60091f61-9174-4b7b-8621-c25559fe7b47")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2540ea5a-574e-4153-86ed-6e768e08a658")
 			(effects
 				(font
 					(size 1 1)
@@ -4805,6 +5000,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "41e10336-a0fb-4b5c-ba71-6d195fbfe47b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7478b9a8-7e7d-4c88-95b6-13a2a1041028")
 			(effects
 				(font
 					(size 1 1)
@@ -5249,6 +5457,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "56d34dd8-18b3-4c8f-911e-4a634c6a1590")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/7f5f01b2-df4a-4bb5-b5cb-422f1e224945")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -5508,6 +5729,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e18af2d7-7e5c-4d9f-a3d1-604692c9ac0c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d7460111-2022-4803-a870-adf127b0a49e")
 			(effects
 				(font
 					(size 1 1)
@@ -5781,6 +6015,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e468317e-0316-453c-8306-a5f4c10478a0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/1eefd338-7389-42c4-b34d-a3cd2ec9c2ac")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -6041,6 +6288,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "924b151c-ddb8-458b-93d0-639492449981")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7d858c9a-9615-4905-88a8-9a138167bc72")
 			(effects
 				(font
 					(size 1 1)
@@ -6428,6 +6688,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "abdad449-69a6-430e-9195-0e487e580dbd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "db2820c2-b6ff-45a2-be97-89234171d22e")
 			(effects
 				(font
 					(size 1 1)
@@ -6872,6 +7145,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bc6baa7d-35bf-4bc8-bd25-262c7f1748e2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/486fa3cf-097a-4470-aea8-c294d1c0d108")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -7131,6 +7417,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "013044f7-738f-4243-9063-793798ef0215")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f77ab0e9-cb94-4f72-8bce-761143ca1adf")
 			(effects
 				(font
 					(size 1 1)
@@ -7404,6 +7703,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "14c9b9ca-6304-4011-9896-613aa47f206a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/cbeb08c2-d877-4d81-a4b6-3dce5d51c876")
 		(sheetname "/Microcontroller/")
@@ -7611,6 +7923,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0e7cca58-25f2-4004-ba59-224bb0941bf3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "75a570b7-e722-45b9-ae5c-e5b7a691ba0f")
 			(effects
 				(font
 					(size 1 1)
@@ -7884,6 +8209,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "586c847c-f539-4f63-b7c9-37f0de53d5e1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/2e0e4874-4b8f-4b93-a3d9-d76f7299a6af")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -8150,6 +8488,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f5fc42cf-f173-4023-bb42-85154111e4f7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/93d5809e-4f2f-4198-8ede-0d7db651673f")
 		(sheetname "/Microcontroller/")
@@ -8364,6 +8715,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "75785aa6-6896-4188-8ea9-b298ccf3ebd2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/237814b3-9a8d-42ee-9ec4-440058a1343b")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
 		(sheetfile "oresat-batteries-sch-pack-1.kicad_sch")
@@ -8522,6 +8886,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ed31aaf0-3d97-4772-92cb-2e7f90705ec9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "503cdb07-78de-427d-b0c4-9b90e55a7546")
 			(effects
 				(font
 					(size 1 1)
@@ -8787,6 +9164,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d6f02444-63ca-49df-863a-d89273121a35")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "80943579-3143-4bea-815d-38673d80ced1")
 			(effects
 				(font
 					(size 1 1)
@@ -9080,6 +9470,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "180ded12-3c85-4415-af36-8e430f18c6f7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/5e0202dd-6df4-4dbf-9f07-c5a15b8ca124")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -9294,6 +9697,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6d8999bf-cd46-4bed-843c-3470073b8648")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/1ef97a34-7fc6-4feb-af61-6bb004abf7a3")
 		(sheetname "/OreSat Power Domain (OPD)/")
 		(sheetfile "oresat-batteries-sch-power.kicad_sch")
@@ -9453,6 +9869,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e4d3f151-91cb-40c2-989d-facae8e5cc08")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "800cf7cf-07a4-473d-9874-1ba2e5394bb5")
 			(effects
 				(font
 					(size 1 1)
@@ -9827,6 +10256,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "275cdf83-e36c-4d4a-8505-4f2ff5ceea9d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/fc96d4b1-14a7-43f5-84da-527b58b6e263")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -10093,6 +10535,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aee01644-eb7e-4fb4-b3fc-b1adc715f132")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/6d062050-9c0a-4544-904b-da01a575e3b2")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -10352,6 +10807,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0eaa699d-67b7-408c-aa12-edfa969b9e2f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "17c6818c-dfc3-4f6d-955a-4adccc0ae503")
 			(effects
 				(font
 					(size 1 1)
@@ -10627,6 +11095,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3059c789-02b3-41c2-bc99-31653b13c4e1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a37b4e27-f4f4-4935-8840-fd096370844a")
 			(effects
 				(font
 					(size 1 1)
@@ -11019,6 +11500,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c0bfc114-250f-4bff-b6ba-86fdec66e7d7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/f5cd113b-7756-4a7e-be00-7234ba3ca265")
 		(sheetname "/Battery Pack 2 (TOP)/")
 		(sheetfile "oresat-batteries-sch-pack-2.kicad_sch")
@@ -11177,6 +11671,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3e35f438-e9d3-48e5-967d-70eb9c20eba1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "41de31bc-6554-460f-b3c7-a6c9555131d6")
 			(effects
 				(font
 					(size 1 1)
@@ -11442,6 +11949,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "14e36891-582a-4a5b-954c-30cd27cc58c7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8cc61965-8447-4917-baac-ca84cd15480e")
 			(effects
 				(font
 					(size 1 1)
@@ -11729,6 +12249,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0f9a4e4e-5b63-463a-b3e4-f35164bfb840")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/995605bd-3ab8-44b4-af47-4c7b7f6c8d75")
 		(sheetname "/Battery Pack 2 (TOP)/")
 		(sheetfile "oresat-batteries-sch-pack-2.kicad_sch")
@@ -11887,6 +12420,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "64c65662-9dd2-4a93-af18-58425ee60046")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "809f8862-7e30-409c-83b8-caa8281808a8")
 			(effects
 				(font
 					(size 1 1)
@@ -12162,6 +12708,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2c864cb6-e562-4bd9-8369-47720250f3ae")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2ed1d3cd-194a-4a10-98bb-5b9af2af8335")
 			(effects
 				(font
 					(size 1 1)
@@ -12587,6 +13146,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0a8b1f6d-986b-4546-ac4d-3b173df7541b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/2dab4f9b-64e7-460c-bdb6-0a117ba2f0e0")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -12852,6 +13424,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c1ea0c6b-aeb0-4900-b82d-c1ca949b0a98")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/68810e50-deab-400a-9111-d6e77020ca2b/d27be4ba-543d-4855-9c90-71a847a69617")
 		(sheetname "/Heaters/")
@@ -13075,6 +13660,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "110698e1-6f2a-4d29-bf47-1cf7b275bc22")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/0b790d62-295a-4a5b-ae1d-db63d3b80289")
 		(sheetname "/Battery Pack 2 (TOP)/")
 		(sheetfile "oresat-batteries-sch-pack-2.kicad_sch")
@@ -13181,6 +13779,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "97a50c34-ae63-47b6-bb11-190d48b09285")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "da115fe6-c87d-423d-a556-3ad08933e246")
 			(effects
 				(font
 					(size 1 1)
@@ -13346,6 +13957,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7c1b1ac7-5f2e-4ee9-a310-792a9f3d6c79")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "25934375-7647-4238-8ae4-040b82bc5ba7")
 			(effects
 				(font
 					(size 1 1)
@@ -13619,6 +14243,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3dad765e-3a8d-4bab-bacd-942d78f4e04e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/a220f6f1-28a7-49fc-8cff-1dda041f8ee8")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -13877,6 +14514,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e8e0098c-17bd-468c-b214-a8e4c0329dc6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "N"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5ed4efbc-af23-401b-b919-8755c7a7d68a")
 			(effects
 				(font
 					(size 1 1)
@@ -14256,6 +14906,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e26b4a9-88ab-4f4d-8c60-7fe8f8dc4cc3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/7afa2fad-d265-4721-8fef-b49f3be73a1b")
 		(sheetname "/Microcontroller/")
 		(sheetfile "oresat-batteries-sch-microcontroller.kicad_sch")
@@ -14414,6 +15077,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7942f525-a889-4e17-985f-3c798da6afb0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7658bed5-5e26-4988-a39f-f8d7850617aa")
 			(effects
 				(font
 					(size 1 1)
@@ -14689,6 +15365,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3cc9943d-d8aa-470b-9d87-d835c8625086")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/0dad4a40-e63c-445f-9d8f-52c382100f59")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -14948,6 +15637,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7128c42e-bcae-42d8-b4a9-56bb9719135d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b75bbd3b-a52b-4886-a0ce-b4b8391222f9")
 			(effects
 				(font
 					(size 1 1)
@@ -15222,6 +15924,19 @@
 				)
 			)
 		)
+		(property "Shared" "N"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "22858775-5ccc-4de1-9b0f-0759aaf13cbb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/3b5b97bc-e938-43f4-abf5-889c65d71e16")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -15488,6 +16203,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c79f09d2-e515-4b59-86e1-5ce84483342d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/1e7eb888-996e-4fdb-9dc9-4b891a6788bd")
 		(sheetname "/Microcontroller/")
@@ -15702,6 +16430,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "469c659f-b084-42ff-b7f0-43fb14287bec")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/32baef07-b43d-468b-993b-5faccb016e7f")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
 		(sheetfile "oresat-batteries-sch-pack-1.kicad_sch")
@@ -15860,6 +16601,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "babc7a6e-1a82-45e0-aedc-78d0c1dde45a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "abb0965d-f227-4e4f-b8e8-e1990907a276")
 			(effects
 				(font
 					(size 1 1)
@@ -16133,6 +16887,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6dd2de11-f6eb-46d3-bfa7-2a6a0b4038ab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/fbb3669f-4c69-4ac8-82c5-47f299796395")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -16399,6 +17166,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c7cc64b3-ec37-41d6-a752-e2f8df7c656e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/6f777da8-7791-49c6-b856-3bee622bd972")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -16613,6 +17393,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c93d14df-6c30-4038-831e-8bbd469d7f74")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/fbb6fffb-f95d-4466-88da-35793336fd26")
 		(sheetname "/Microcontroller/")
 		(sheetfile "oresat-batteries-sch-microcontroller.kicad_sch")
@@ -16771,6 +17564,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "20c39db6-39de-4fa7-b6a6-96b883357532")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9b9c3e4b-49c7-449e-a6d6-90096636b8cf")
 			(effects
 				(font
 					(size 1 1)
@@ -17044,6 +17850,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6346cf88-4e53-4bc0-8717-e793e2d88964")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/23ca3d6a-321a-432e-9cae-439701d92068")
 		(sheetname "/Microcontroller/")
@@ -17258,6 +18077,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cdda94b6-de7e-407b-8602-2e466c03b3dd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8d0afcdc-b10b-42c7-8705-62285dc099ae")
 		(sheetname "/")
 		(sheetfile "oresat-batteries.kicad_sch")
@@ -17416,6 +18248,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2adbada9-f91a-4eee-be21-e7c5ffe31678")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0802aa22-2b2d-4c1f-8ca1-1c05956eae77")
 			(effects
 				(font
 					(size 1 1)
@@ -17683,6 +18528,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "daab7e93-d1ee-41a4-8b9a-726b44a101bf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "N"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "28b80454-55b2-4904-bbcd-a299ef3509dc")
 			(effects
 				(font
 					(size 1 1)
@@ -18009,6 +18867,19 @@
 				)
 			)
 		)
+		(property "Shared" "N"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "118274d1-fcc4-4017-bba1-99ddc5cc164a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/230814de-a5a0-4643-bf9d-2fbd811979e9")
 		(sheetname "/Battery Pack 2 (TOP)/")
 		(sheetfile "oresat-batteries-sch-pack-2.kicad_sch")
@@ -18018,6 +18889,7 @@
 				(pins "1" "2")
 			)
 		)
+		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -3.625 -36.525)
@@ -18325,6 +19197,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "11c7b438-e883-47ad-b4ef-5a762e807118")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/fe2d3996-9803-443e-8418-d4c51db25f0b")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
 		(sheetfile "oresat-batteries-sch-pack-1.kicad_sch")
@@ -18496,6 +19381,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "23cc5b15-dff7-4a5c-a92d-5fc6ad47b5b7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4233e339-82df-407d-add1-472a8b0ae3f6")
 			(effects
 				(font
 					(size 1 1)
@@ -19196,6 +20094,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "850fb73c-ddca-4a5f-8e9e-9e143475e0f5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/2118e175-fd46-47e5-91cd-66c6597791b4")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -19423,6 +20334,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2ac9b034-2c96-4254-82ca-a95fece23477")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Fiducial*")
 		(path "/4a04648a-9569-4423-b34c-e0096b14f829")
 		(sheetname "/")
@@ -19538,6 +20462,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b3741bfa-0488-49dd-af91-91c1ee0800c4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f46e25f0-8e36-47fd-91b4-e701ae130e43")
 			(effects
 				(font
 					(size 1 1)
@@ -19703,6 +20640,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "679b5af1-0ac0-4732-8352-064ae93f4b02")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "790e48ce-771a-4552-aa29-872d04907006")
 			(effects
 				(font
 					(size 1 1)
@@ -19976,6 +20926,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ef5c2ac2-8677-40f1-8000-dd96257e6535")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/b88abc6c-3ff0-46ad-b1d4-2bd23e3e22ee")
 		(sheetname "/Microcontroller/")
@@ -20236,6 +21199,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f35420ac-4dc6-460a-9d95-0cb45f385535")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8f04bdd0-0c2b-4e18-8868-35206fe8035e")
 			(effects
 				(font
 					(size 1 1)
@@ -20575,6 +21551,19 @@
 				)
 			)
 		)
+		(property "Shared" "N"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "66620af9-5b64-4aab-96d0-92ce648132cf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/3d690d81-0c6c-46fe-8236-14049b410e0e")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -20833,6 +21822,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b6b7a4d4-1b6a-4821-8e01-48abbcdd1b34")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a444b2dc-a91b-474a-a9c7-8072ee9e10f0")
 			(effects
 				(font
 					(size 1 1)
@@ -21161,6 +22163,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6eb30bc8-f5a3-45f7-a9f2-e5cdfb2cef3e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "N"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8c9df21a-18a5-4eed-9cd0-723ab72e1494")
 			(effects
 				(font
 					(size 1 1)
@@ -22812,6 +23827,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ee8c172c-a706-4b08-bf48-ec91b3669654")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/b63e737e-e6fa-4440-bebf-c08b03633b77")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -23078,6 +24106,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fb4b9775-701e-47ca-9455-d300b22b17a9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/24f1fae5-8a3a-4ac5-a8cf-a0a7802a99e0")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -23292,6 +24333,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7c0cbc43-ddec-4f45-a68e-509a8c088173")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/2a61fb28-fd91-4427-adf3-04ce747623bd")
 		(sheetname "/OreSat Power Domain (OPD)/")
 		(sheetfile "oresat-batteries-sch-power.kicad_sch")
@@ -23450,6 +24504,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "34791ee8-a1ad-4a5e-8010-1db2ef41c6ac")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "238a2afd-b933-4e1c-b311-5f5a42249138")
 			(effects
 				(font
 					(size 1 1)
@@ -23715,6 +24782,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8d46de79-c3b6-43fe-850d-dcd9562e52ad")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fe98b5d9-ef66-434e-ab50-2faa4895a021")
 			(effects
 				(font
 					(size 1 1)
@@ -24096,6 +25176,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e56bf598-e336-43f7-b0d7-caf894cdb8df")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/5b8955a1-1ead-4dba-847f-0154f1eb677b")
 		(sheetname "/OreSat Power Domain (OPD)/")
 		(sheetfile "oresat-batteries-sch-power.kicad_sch")
@@ -24253,6 +25346,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7950697b-05af-4102-b4cb-80a4018ac185")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9fb4f7dc-b37e-4547-8a85-6041d3ac7f21")
 			(effects
 				(font
 					(size 1 1)
@@ -24592,6 +25698,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "869be13a-5c85-41f6-b14e-5309041af5ed")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/58b09502-bdea-4807-a48b-849b09473cec")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -24860,6 +25979,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d616b956-5d93-4e80-bdbf-5f18eb44af0d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e2734834-56ce-47ab-81b1-0ee8e45a202d")
 			(effects
 				(font
 					(size 1 1)
@@ -25313,6 +26445,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fd8cfda5-dc14-4a58-a1ee-9c8ad4c238fc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/43b4e374-df64-4ef6-a222-eff56c6d8f70")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
 		(sheetfile "oresat-batteries-sch-pack-1.kicad_sch")
@@ -25743,6 +26888,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b1e54325-a563-4dc2-8020-8cc0fc37de63")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "49063d9a-18e4-4101-9432-a125bb51b0eb")
 			(effects
 				(font
 					(size 1 1)
@@ -31033,6 +32191,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0aa8d0d9-1c58-4228-9d7f-8082818e6097")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/3b385893-b440-4782-8498-81e753be5405")
 		(sheetname "/OreSat Power Domain (OPD)/")
 		(sheetfile "oresat-batteries-sch-power.kicad_sch")
@@ -31190,6 +32361,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "af82f47e-532f-4606-925a-dc093aba39f3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5ec7f55c-7cd5-4189-a25c-06797787ed17")
 			(effects
 				(font
 					(size 1 1)
@@ -31526,7 +32710,7 @@
 				)
 			)
 		)
-		(property "Description" "Mosfet Array 20V 2A 600mW Surface Mount SOT-26"
+		(property "Description" "Mosfet Array 2 P-Channel (Dual) 20V 2A 600mW Surface Mount SOT-26"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -31564,7 +32748,7 @@
 				)
 			)
 		)
-		(property "MFR" "Diodes Incorporated"
+		(property "MFR" "Diodes Inc"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31596,6 +32780,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "67440b9a-5828-4570-a8c2-3d9a0340aea4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5800453c-d9e5-45ba-9c2b-1ab4bdca7e02")
 			(effects
 				(font
 					(size 1 1)
@@ -32012,6 +33209,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ca1ab472-2fd9-41f6-ad8e-6f550bebf578")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/68810e50-deab-400a-9111-d6e77020ca2b/12b32aa8-be23-476c-be2e-8db09bab9f22")
 		(sheetname "/Heaters/")
 		(sheetfile "oresat-batteries-sch-heater.kicad_sch")
@@ -32344,6 +33554,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3645f93e-ad84-4e75-bf43-1b63bc267bbf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/bf1cce77-de27-41a1-819f-2adf6bb1db71")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -32610,6 +33833,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "674787e2-ab07-4cb7-b216-ddb1e51cbbd5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/f3f91252-f0f4-4415-a3ca-725d51b4e6b1")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -32868,6 +34104,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8f7d0064-84fb-4970-b3be-ad80635c65ff")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3d56585c-f5a3-4735-97c1-860041f94104")
 			(effects
 				(font
 					(size 1 1)
@@ -33206,6 +34455,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "89e0e393-d39a-42e1-bfbe-220a76903a3a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/68810e50-deab-400a-9111-d6e77020ca2b/3662e2df-0a9a-40ec-b4b8-c53cef043ad8")
 		(sheetname "/Heaters/")
@@ -33481,6 +34743,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9feabb5b-538b-4274-ac3f-318a9db2e772")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/05be6ffd-8191-4f9b-b59d-8966f8314caf")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -33736,6 +35011,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4cbaa080-f45c-4e98-94b4-2435c8a4421b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cf32f8f9-22ba-494a-b36f-43da9927f353")
 			(effects
 				(font
 					(size 1 1)
@@ -34561,6 +35849,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a04456b5-3c83-4483-978d-d042bcf0ac3a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/42ed9e96-f3ef-421a-b65c-fac011136b50")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -34829,6 +36130,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3a78cfd9-2046-42d9-99cd-5f68e7cfbcf7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/7bae3553-d368-43f3-9a46-c1ac63be7cea")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -35088,6 +36402,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9f86d131-9997-4a18-94bd-0e232c15936b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "188a72a3-d4e1-47fb-b7e2-a4c5f801f92f")
 			(effects
 				(font
 					(size 1 1)
@@ -35522,6 +36849,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6c4f6532-4270-439a-8046-d23dd740f083")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/0b327fd4-28d4-4a72-8cc7-f37685f6e325")
 		(sheetname "/Microcontroller/")
@@ -35791,6 +37131,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b9122ec9-b006-469b-96f0-506ec1250f49")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "86d51385-9393-4c1b-8f7e-f290b63b99ef")
 			(effects
 				(font
 					(size 1 1)
@@ -36217,6 +37570,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1ad2bda7-c65a-47d4-991b-0ff4ff5d1871")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Vishay*PowerPAK*1212*Single*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/9709a6eb-6402-4e62-a99d-340dc49a8b87")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -36584,6 +37950,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8bf85a50-04fb-450b-82aa-71ed3add4191")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/016f007d-c072-466d-b75f-63e9a732c0d6")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -36843,6 +38222,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0711587b-7790-4cda-a1ba-d81240162702")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "62ebaace-6390-4453-a09e-e1378d2ec0e9")
 			(effects
 				(font
 					(size 1 1)
@@ -37116,6 +38508,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "01c33a60-2e90-4488-a3ad-e7ee8e353264")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/4e7ad25b-9e1c-4f51-b8ed-31d03fe7bff5")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -37375,6 +38780,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c385239a-b3a9-4996-b2ac-2de6858fa321")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b3c3dc79-962c-4017-9545-e43399be31dc")
 			(effects
 				(font
 					(size 1 1)
@@ -37642,6 +39060,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5c8f7841-13ff-4010-b785-2bfcb518b16f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ea69cb52-cc8c-49b1-9d6a-5c7673cfe57a")
 			(effects
 				(font
 					(size 1 1)
@@ -38181,6 +39612,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4a11aa72-48fe-4927-bcbe-c946d3cbf8c1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/b471e457-d4ff-4e2a-a823-50e27e0f5530")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -38396,6 +39840,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "be4da95c-4c32-49ce-a50c-6adfdc71ed5b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/d291f82b-aac7-42cd-82a6-4a1a28c181c0")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
 		(sheetfile "oresat-batteries-sch-pack-1.kicad_sch")
@@ -38554,6 +40011,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3563399c-9e6e-475b-8fe5-144c1e5aa50c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "64611cd2-248e-4589-b9f3-19159b5bc36c")
 			(effects
 				(font
 					(size 1 1)
@@ -38827,6 +40297,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8f38cc25-f436-4617-a4e1-4be0e87ee848")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/a4c2b4c2-79ac-49b6-aa9d-5049c94bcfbf")
 		(sheetname "/Microcontroller/")
@@ -39086,6 +40569,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9865cfd1-1932-455a-bbfc-968160f600dc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d275854c-4e8e-4999-9130-f17a969d1459")
 			(effects
 				(font
 					(size 1 1)
@@ -39359,6 +40855,19 @@
 				)
 			)
 		)
+		(property "Shared" "N"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cca59348-e127-44b0-942e-c903e77719ee")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/59b0afdf-202f-47c8-9c63-c2f5b8bbdae5")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -39573,6 +41082,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a8889f38-ebfb-4f35-ab34-2a933e48150d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/48a5470b-970f-4c1b-8cae-1199a75e31cb")
 		(sheetname "/Battery Pack 2 (TOP)/")
 		(sheetfile "oresat-batteries-sch-pack-2.kicad_sch")
@@ -39679,6 +41201,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7a1f4311-ba45-4626-b255-4934a5a32231")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eb6547c3-954a-4388-9825-3cdd85dd8452")
 			(effects
 				(font
 					(size 1 1)
@@ -39844,6 +41379,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d8b4376f-d911-4b70-9341-0a1ac5ed2118")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e7f36d67-6fba-4668-8e63-f79c95762a68")
 			(effects
 				(font
 					(size 1 1)
@@ -40117,6 +41665,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "38d989ba-a8a0-4257-9757-710e247c2284")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/9a7105f1-3215-4212-a3a1-f1fdb296186c")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -40383,6 +41944,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "23926377-eb74-473b-9c04-080a1ba982b1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/8f615f08-c104-4387-9c85-b0502bad7e1d")
 		(sheetname "/Microcontroller/")
@@ -40610,6 +42184,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4dfee621-5c85-4c8c-bd37-d0694d0be2d2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Fiducial*")
 		(path "/a2ddc3c0-f667-4fbe-8f96-063ce18b42d1")
 		(sheetname "/")
@@ -40777,6 +42364,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fd82e367-0155-4987-8a1e-22ee76316bae")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6343b50f-8492-4635-aa14-8c965a18ba3b")
 			(effects
 				(font
 					(size 1 1)
@@ -41050,6 +42650,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "418336b4-b981-46b1-a1f1-6b1936700b90")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/879bf853-6d8b-4189-8435-c46338eed370")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -41310,6 +42923,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "85d0b278-f26e-4403-bf33-69c8d61ef660")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e7ce0a8b-65ab-4ea8-a258-b9ce5fb7657b")
 			(effects
 				(font
 					(size 1 1)
@@ -41703,6 +43329,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "374b0363-368d-4a9f-82d7-e7acc144bfba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/75935976-deb4-420c-9808-bec95cf07c20")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -41869,7 +43508,7 @@
 				)
 			)
 		)
-		(property "Value" "MAX4211"
+		(property "Value" "MAX4211FETE"
 			(at 0 3.33 0)
 			(layer "F.Fab")
 			(uuid "d653ae02-4e6d-4ef8-a965-5d434a7a964b")
@@ -41975,6 +43614,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "358f209f-7aa4-4d7d-ba96-6c241032290d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c93fc6fa-fb36-4c4c-bd35-76b94336a8d5")
 			(effects
 				(font
 					(size 1 1)
@@ -42588,6 +44240,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5098b2b7-dacc-4405-ad26-f1c857dbca68")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/fb617aff-0ec8-4b42-8ae3-bef030f27108")
 		(sheetname "/OreSat Power Domain (OPD)/")
 		(sheetfile "oresat-batteries-sch-power.kicad_sch")
@@ -42746,6 +44411,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "51db38aa-a7fa-4d3e-a608-6e898b7b489e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5ba1b5bb-cbe0-4b3f-9259-2e86c65db02e")
 			(effects
 				(font
 					(size 1 1)
@@ -43021,6 +44699,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "63b20ac6-aaae-41b3-b168-f4be72d18a1a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/d385d8a8-b80b-4ee7-b9ce-21991785a21c")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -43281,6 +44972,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5156979f-5fc9-452a-ae07-7d313301ac6e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4671a4b4-46c0-4692-a6f6-663f4392c6e5")
 			(effects
 				(font
 					(size 1 1)
@@ -43549,6 +45253,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b2ddec80-45a6-4d45-8e75-c8d263c7c1e3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aa6ff325-6865-414e-acd4-5920121d20bf")
 			(effects
 				(font
 					(size 1 1)
@@ -43880,6 +45597,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cbde3fd0-a1eb-4005-ad2f-400cf3460898")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/1c9f787e-3cdf-4cca-86e0-abace113712c")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -44146,6 +45876,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "40272c2f-02ac-4170-81d6-6d296bafe3cd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/170e8983-2dac-4584-92b3-4117289d135a")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -44360,6 +46103,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20da91fe-1796-4e0f-ba59-225a499ac920")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/ddbc3488-4226-4360-800d-767e49524f97")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
 		(sheetfile "oresat-batteries-sch-pack-1.kicad_sch")
@@ -44519,6 +46275,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "10d2e80d-b266-4526-a607-a883388b2da7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "N"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6abe6b37-f9a8-44b1-b062-6f5b047c95c1")
 			(effects
 				(font
 					(size 1 1)
@@ -44871,6 +46640,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dd439283-b260-4a44-87dc-324fe37d0396")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/ec2794a9-0933-43e0-b93c-459d324fd28d")
 		(sheetname "/Battery Pack 2 (TOP)/")
 		(sheetfile "oresat-batteries-sch-pack-2.kicad_sch")
@@ -45214,6 +46996,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c8050223-8759-4d5c-bc4c-8cf6770b6dcc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/4a44f2a1-fe52-4331-8633-d8415351e623")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -45473,6 +47268,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "44d57553-b24f-4b8a-a7d6-f5ed2b240118")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "936f0810-45ea-4559-b9a2-0ef24f31adb7")
 			(effects
 				(font
 					(size 1 1)
@@ -45745,6 +47553,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "13e39f89-560a-460e-9119-2d16d1f2c8d3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/a3f06e84-097a-4bd0-8732-2f77ff14a297")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -45979,6 +47800,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e1e6bf62-ea3f-41a3-b417-59fd89540fde")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/72593847-958d-46a0-9c15-f3c6a3e6f89c")
 		(sheetname "/OreSat Power Domain (OPD)/")
 		(sheetfile "oresat-batteries-sch-power.kicad_sch")
@@ -46085,6 +47919,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9cbd832d-6881-4a25-91a1-c6239810e024")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9f0586a1-12a5-4efa-aa37-f0486295c59a")
 			(effects
 				(font
 					(size 1 1)
@@ -46250,6 +48097,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "55c7606c-55ff-4b46-87d3-2533dad04815")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3be70c77-b8ba-440a-aa13-9477ab347b1a")
 			(effects
 				(font
 					(size 1 1)
@@ -46518,6 +48378,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7771d0d6-89c8-4d17-9186-8a08ef578575")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9e808e7f-65c0-4abd-aa4d-8a93f5ba55c3")
 			(effects
 				(font
 					(size 1 1)
@@ -46892,6 +48765,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b875c9b0-506d-4b0c-a33d-55ce691b70f7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/65147be6-4dac-44ef-b862-80f68e35186a")
 		(sheetname "/Microcontroller/")
@@ -47158,6 +49044,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ba2dbd5d-a5d2-4843-bf2c-c565a70fc890")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/68810e50-deab-400a-9111-d6e77020ca2b/3e2b4e7b-e4ca-44f3-be21-796805ae9292")
 		(sheetname "/Heaters/")
@@ -47370,6 +49269,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "adad144e-46ba-4e60-8dd3-a20749780f15")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/cbf62c5a-7388-4725-8cc7-d4e712d78db4")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
 		(sheetfile "oresat-batteries-sch-pack-1.kicad_sch")
@@ -47528,6 +49440,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c2d6c767-c080-437f-959f-5639d272bba8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fec6d30a-3e3e-4f12-bb1f-c481f5399d54")
 			(effects
 				(font
 					(size 1 1)
@@ -47801,6 +49726,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fa2b3da3-cb0c-4bbd-8bdb-90a4d3185e3a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/280ab344-0bcb-4413-b5c2-99fce4acf156")
 		(sheetname "/Microcontroller/")
@@ -48015,6 +49953,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "acb8dd91-4e06-4f36-bc5b-696584cd1df5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/1b3bb826-4dd6-4a48-bfe6-de26fe3445a6")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
 		(sheetfile "oresat-batteries-sch-pack-1.kicad_sch")
@@ -48173,6 +50124,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "642b83ff-c712-4fa3-8ef0-0386922a0fd1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e7de969f-ec33-4ef7-a225-5ce7287ae73c")
 			(effects
 				(font
 					(size 1 1)
@@ -48440,6 +50404,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "17d68d53-ace9-4b98-a96e-b319e2644d30")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "be30a3c2-f673-4d64-8770-570fb97f05f2")
 			(effects
 				(font
 					(size 1 1)
@@ -48904,6 +50881,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "87c4973b-0aeb-4497-bc90-7c40caabb397")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/0a2ce56e-df76-4585-8d4f-6057e0f72512")
 		(sheetname "/Microcontroller/")
@@ -49163,6 +51153,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "006484d9-eb0a-4784-a421-a9b8f4816ed9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e1f3eb6b-fa43-48d0-915a-ded95a2c1524")
 			(effects
 				(font
 					(size 1 1)
@@ -49430,6 +51433,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2ab1405d-846a-400e-8839-76c3e4045566")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "N"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c872b84f-83d2-4f83-9b4b-93309ee722f6")
 			(effects
 				(font
 					(size 1 1)
@@ -49761,6 +51777,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "90d5d1d6-7651-4787-a365-d35558624261")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/2cbcf372-bf93-4b2c-949f-cfaf74ef9ac8")
 		(sheetname "/Microcontroller/")
@@ -50027,6 +52056,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "12fa2512-3263-4e7f-809e-3a954be1da1b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/0f87333a-dd24-4ced-a772-e524e15ccac0")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -50284,6 +52326,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "26e695bb-84f9-4025-a674-a81a3f34c699")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "69c6ebe9-aeb9-4000-973c-ea72492583a3")
 			(effects
 				(font
 					(size 1 1)
@@ -50728,6 +52783,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d2818e40-f71b-4e9c-ab5e-abf33455e051")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/708814a1-8d79-470e-ab9f-7a82de358355")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -50942,6 +53010,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cafaae57-16e5-4f06-917c-44e6a745fd2e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/e7906906-11ea-41c2-a552-6f91a0a230df")
 		(sheetname "/Battery Pack 2 (TOP)/")
 		(sheetfile "oresat-batteries-sch-pack-2.kicad_sch")
@@ -51048,6 +53129,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0f28dde2-923b-4483-9c44-8a28e8fcf98f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0b856f94-5f22-458b-8f67-82e6274e57e0")
 			(effects
 				(font
 					(size 1 1)
@@ -51214,6 +53308,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4b34efe0-7eb7-4728-9da3-41fec5ef8471")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ceca7dc1-d7eb-44a3-8403-584be4e90698")
 			(effects
 				(font
 					(size 1 1)
@@ -51600,6 +53707,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b6b28639-fbf2-4062-b203-0381287e4b96")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/764afa3d-ad78-4949-8c6e-9685db81d41d")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -51854,6 +53974,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "07b1b722-4bf5-4b0d-b6db-5ab2a5bae46a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/df428bbe-7975-4b9a-8e20-955275932df3")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -52068,6 +54201,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a1dc68eb-a150-4190-af29-40efa5f1ce35")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/d634f7a9-d741-4e38-a127-22aa25cb73f3")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
 		(sheetfile "oresat-batteries-sch-pack-1.kicad_sch")
@@ -52174,6 +54320,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9e018392-7e8b-4e73-8053-5b7cc4c70248")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4d59b8f5-ef46-4c87-b753-522ac2fe2a62")
 			(effects
 				(font
 					(size 1 1)
@@ -52339,6 +54498,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "04c0224c-df38-4559-8275-c707278efc61")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4c73aad4-998c-4ce9-a150-e40275956cfc")
 			(effects
 				(font
 					(size 1 1)
@@ -52614,6 +54786,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "61fbad40-8304-4d11-b38e-103a11ca428a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/979ecd1a-b902-405a-95c2-7ff468453b30")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -52882,6 +55067,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5fadee5a-1d62-4da9-aad4-78d05ac8a45e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9cfe8e09-fa87-4efe-96d9-46a7ff568c87")
 			(effects
 				(font
 					(size 1 1)
@@ -53326,6 +55524,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0321b0e1-54f0-42e7-af52-8729a9fecc67")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/d54e72d9-0b10-4609-a20a-b694d5b3fccb")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -53592,6 +55803,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "55b2a829-4aeb-4c3b-943e-1ce2df0c48a8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/91294fff-528c-4d32-883c-0bae6c95cc07")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -53806,6 +56030,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c7e6406-5cf6-4d7a-aca5-1b3c74266e0f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/bc5ee582-c374-4e8b-b995-a14c2d79b97e")
 		(sheetname "/Microcontroller/")
 		(sheetfile "oresat-batteries-sch-microcontroller.kicad_sch")
@@ -53964,6 +56201,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "563a27de-e01d-4e11-9fa2-4afb202efa5a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "92a2c167-7cef-4d26-9b5f-be3ed2da4e20")
 			(effects
 				(font
 					(size 1 1)
@@ -54230,6 +56480,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6e2a0b42-0823-44dc-a816-1e77ac6673c1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d8763569-8ba9-4136-852a-0fbe1ae05cff")
 			(effects
 				(font
 					(size 1 1)
@@ -54505,6 +56768,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ade8ccc4-ed7c-4453-824f-0f03a0977ceb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a8eb21f6-1187-4305-9776-e9592b9d5c31")
 			(effects
 				(font
 					(size 1 1)
@@ -54947,6 +57223,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3ebf93c1-7016-4ed3-bace-54e627b9346c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Crystal*")
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/776c3c45-a892-47f2-b92b-5494787c6137")
 		(sheetname "/Microcontroller/")
@@ -55177,6 +57466,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c3cd5f88-c7d1-4d05-9da5-0b19fe4751d4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "26fba8bb-b05e-40f3-b806-f3bb3b80d3e9")
 			(effects
 				(font
 					(size 1 1)
@@ -55589,6 +57891,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5b3f76ff-765c-469e-83af-d9f668aff066")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/a1d95fb4-e706-4ade-b534-1da121614a48")
 		(sheetname "/OreSat Power Domain (OPD)/")
 		(sheetfile "oresat-batteries-sch-power.kicad_sch")
@@ -55747,6 +58062,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2d8b0801-e9ac-4971-a62e-351e35752c30")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a6c8a716-9a00-42e3-8689-3982eaf018cf")
 			(effects
 				(font
 					(size 1 1)
@@ -56020,6 +58348,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e62ad3fd-3756-4e61-a7c4-a210a3862869")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/340d5c19-ffee-4b76-9adf-43e9c240833b")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -56234,6 +58575,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cfc1c303-8ef4-4af1-b7d3-58d3b000bfb0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/66a51868-bad6-47f4-95d8-edfc378d67f9")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
 		(sheetfile "oresat-batteries-sch-pack-1.kicad_sch")
@@ -56392,6 +58746,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "47281341-b08a-4e4b-8cee-a3ea1fdb094e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6d730ea3-9d18-41a9-8013-d9e8ac78f1bf")
 			(effects
 				(font
 					(size 1 1)
@@ -56665,6 +59032,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "67579c24-f3bc-40bc-8685-bc480db7eb7f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/f25954c9-d9f0-4e89-a6f8-01155c960257")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -56924,6 +59304,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "275585ac-575a-4492-ac8d-fe9f877b0279")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1d847e35-2f18-4155-a83f-ee94009a9b55")
 			(effects
 				(font
 					(size 1 1)
@@ -57197,6 +59590,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fa14156c-6e4c-4054-a668-1e0852ee0665")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/cc061157-4c6c-4877-9d4b-f6609a1c8c28")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -57456,6 +59862,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9527efdc-15d5-4a10-aa1a-5855225ad437")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ed926aa7-fb9a-4bee-9c61-f357c5127ab4")
 			(effects
 				(font
 					(size 1 1)
@@ -57729,6 +60148,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "51d8eab5-3acd-4ce3-b545-ece408046c6d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/673f39f3-eb13-421b-9616-286309f22333")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -57988,6 +60420,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7c7e1c07-9cbd-40d5-a5a0-6aec5462989f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6bc62756-5996-4b90-97a1-45e53d772c98")
 			(effects
 				(font
 					(size 1 1)
@@ -58262,6 +60707,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6a80a286-d8a1-4718-b847-0962b5346fea")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/fe00101b-6794-40e6-bddf-cfac85d5d880")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -58476,6 +60934,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6a86241a-6a3c-4ab9-a0d4-b7aeca4c4b69")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/1e7fc752-f008-45fc-bcca-015f2bf1c410")
 		(sheetname "/Battery Pack 2 (TOP)/")
 		(sheetfile "oresat-batteries-sch-pack-2.kicad_sch")
@@ -58634,6 +61105,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b31938a3-4edb-4fb0-8aaa-3cdd570147f0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2c46a802-f97d-41ae-9a75-7538624d21c1")
 			(effects
 				(font
 					(size 1 1)
@@ -58900,6 +61384,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "258a9484-32bc-4581-9efa-b3d04c576a53")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8773f7f8-aa95-48c7-bcc3-47639d9c72d9")
 			(effects
 				(font
 					(size 1 1)
@@ -59186,6 +61683,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4c6aeaa3-e411-4377-a2af-7b8675894107")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/cd83b864-ff53-4c9e-89e1-34152eebb1aa")
 		(sheetname "/Microcontroller/")
@@ -59388,6 +61898,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "37a9c1cb-207a-45c3-b574-43974ce66c04")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/a5a807db-097c-442c-b1d0-3af430bb843f")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
 		(sheetfile "oresat-batteries-sch-pack-1.kicad_sch")
@@ -59546,6 +62069,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ffc5e4d3-ec63-404e-97a0-8e176285c3f9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "71d82585-a1a9-4454-be9e-a96fb2a7c3e9")
 			(effects
 				(font
 					(size 1 1)
@@ -59812,6 +62348,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6012e61f-2f55-4ffd-9675-e8b26b06f5d2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "129e3575-32ab-4303-a74f-9f1a6290247f")
 			(effects
 				(font
 					(size 1 1)
@@ -60087,6 +62636,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e6a1a02b-7099-4659-b79c-0ce3331e4125")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "acd84e51-8242-4d0a-823c-c29124e7cb41")
 			(effects
 				(font
 					(size 1 1)
@@ -60531,6 +63093,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "186e18de-abd4-467c-8ce8-c93c48587bc3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/0e113c5d-5d42-4366-a16c-12375e20febc")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -60786,6 +63361,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "77a4ab2c-eb66-4533-8ad6-5d3fb15c67fe")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "N"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8196ceaf-7ed0-473c-af30-975068efef41")
 			(effects
 				(font
 					(size 1 1)
@@ -62436,6 +65024,19 @@
 				)
 			)
 		)
+		(property "Shared" "N"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3d141b2c-388a-4956-a64d-1d3add28b184")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/ecd7057d-69d0-425e-9378-9c97eebfa588")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
 		(sheetfile "oresat-batteries-sch-pack-1.kicad_sch")
@@ -62861,6 +65462,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2aaf4744-da13-4597-8bc8-4c977cbb041c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/cc123cd5-ae6e-418e-b1b3-c248c1b971ee")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -63147,6 +65761,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dbd4739e-dfb5-4522-a39e-441c33deee17")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/03c77724-6e15-40d0-a72c-03ef66a7310a")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -63406,6 +66033,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "dfe1099d-d5de-4cdc-b714-5756d02e3f67")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "30f98227-93d0-4c57-96fe-cd40e963c6f5")
 			(effects
 				(font
 					(size 1 1)
@@ -63673,6 +66313,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b77dec0f-96f7-4adc-b4d1-7d2023bd5524")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2830ede8-2e4e-4c78-a887-3e0ed4c2ebaf")
 			(effects
 				(font
 					(size 1 1)
@@ -63969,7 +66622,7 @@
 				)
 			)
 		)
-		(property "Description" "Mosfet Array 20V 2A 600mW Surface Mount SOT-26"
+		(property "Description" "Mosfet Array 2 P-Channel (Dual) 20V 2A 600mW Surface Mount SOT-26"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -64007,7 +66660,7 @@
 				)
 			)
 		)
-		(property "MFR" "Diodes Incorporated"
+		(property "MFR" "Diodes Inc"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -64039,6 +66692,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5e219131-9e96-4a64-ada5-37c920715599")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "de93875e-fd34-4a82-aad2-8496a839fdf1")
 			(effects
 				(font
 					(size 1 1)
@@ -64456,6 +67122,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bb304d38-6f02-4e2e-b938-6e6e46560c5e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/65beac10-7b39-4e9c-baaf-e8b4552cb1db")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -64722,6 +67401,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0508ab1f-421f-449b-a7d0-4608a2d11b3e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/e07e5f88-47dc-4395-899b-c2428e8d8623")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -64936,6 +67628,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f086fa0d-650e-4d95-a1d8-f536eb94cb28")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/759cd67b-94ce-4f4e-b8c6-bec727ef557b")
 		(sheetname "/Battery Pack 2 (TOP)/")
 		(sheetfile "oresat-batteries-sch-pack-2.kicad_sch")
@@ -65094,6 +67799,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6769c105-0861-4f64-981a-35b12b3fa740")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "03657ac8-688d-4003-ae1b-284dc7350701")
 			(effects
 				(font
 					(size 1 1)
@@ -65367,6 +68085,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "297d4ef6-6490-483f-a382-3efccf8f2fa7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/eecd5c12-d232-4e41-8aba-1ace4fc792e1")
 		(sheetname "/Microcontroller/")
@@ -65626,6 +68357,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c133f483-d361-4e70-93c7-cc2f1bf7474f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c22ce4a2-d166-4aeb-a882-5e26c07d816b")
 			(effects
 				(font
 					(size 1 1)
@@ -65899,6 +68643,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "589ef56a-1ae2-408e-aeaf-10c202243430")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/e7a1dd72-b34e-4e34-b973-a6e4873e826a")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -66165,6 +68922,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e406127a-14c0-468b-a9f7-8333baf7326c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/9740c048-a7b5-44d1-b6d6-0d660fe4a9ed")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -66379,6 +69149,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "54a62ff3-2c05-4c2c-b33b-ad7ca06aa930")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/52d7d017-5f5d-4529-b4b6-d40283913d8f")
 		(sheetname "/Battery Pack 2 (TOP)/")
 		(sheetfile "oresat-batteries-sch-pack-2.kicad_sch")
@@ -66536,6 +69319,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "687a5336-17ae-4a82-b2ac-9ccc8f69119a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6bac9824-fad4-4e27-b5df-6b2429707be7")
 			(effects
 				(font
 					(size 1 1)
@@ -66917,6 +69713,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "52463032-0857-4abf-84c8-e9e08a8a3970")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/ed2e28e9-28c6-4c01-9e42-820df6280e4d")
 		(sheetname "/OreSat Power Domain (OPD)/")
 		(sheetfile "oresat-batteries-sch-power.kicad_sch")
@@ -67023,6 +69832,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "943d00d9-2d44-4af1-bb53-051484b3021b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9cfcbac9-f79e-4120-9fbf-18a2f0952a95")
 			(effects
 				(font
 					(size 1 1)
@@ -67143,6 +69965,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0b47c583-5b3c-4fd9-aa69-74436fda88e7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/3bad9752-e875-41d3-a16d-5d1b838c1910")
 		(sheetname "/Battery Pack 2 (TOP)/")
 		(sheetfile "oresat-batteries-sch-pack-2.kicad_sch")
@@ -67249,6 +70084,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a1598c86-1f3a-409a-ab51-51972f626c0d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b8714b09-9147-4eeb-bd1d-e9b064efeb2f")
 			(effects
 				(font
 					(size 1 1)
@@ -67414,6 +70262,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "76b63f8f-28df-4a1a-b140-2980f514148c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e45a66f0-1c0d-4443-b0cc-c3c871276683")
 			(effects
 				(font
 					(size 1 1)
@@ -67687,6 +70548,19 @@
 				)
 			)
 		)
+		(property "Shared" "N"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bcfea6f5-826e-4f37-8f0c-00fcb1f80c39")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/dd62f2a9-01b5-4fb8-a9d4-59d17506aa96")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -67946,6 +70820,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f12dfb28-f7d2-4e2e-9254-bf449fbc277b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9b237dd6-e4d8-404f-8a40-cc8515ac656a")
 			(effects
 				(font
 					(size 1 1)
@@ -68379,6 +71266,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "086e6ced-39ef-4f25-899b-c4263625eee1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/3869c274-7191-490a-962b-efd320c9e9a5")
 		(sheetname "/Microcontroller/")
@@ -68638,6 +71538,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "90e96340-f20c-412e-9088-e16eb599d340")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20b58952-2a72-4615-a3fd-229a1085511c")
 			(effects
 				(font
 					(size 1 1)
@@ -68911,6 +71824,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a05f959f-80dd-4717-980b-52fc608b8d2b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/a336133e-bc25-4eec-82f8-ff4ae36386c9")
 		(sheetname "/Microcontroller/")
@@ -69177,6 +72103,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a185cd2f-da5e-4a19-b6a6-2a172556ec81")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/d6428236-bb7b-4d9e-9421-c2409360db91")
 		(sheetname "/Microcontroller/")
@@ -69389,6 +72328,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8fcff399-76f6-479f-9cfe-9e13925e214f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/c946a0df-56b0-44df-a662-1569526bb90f")
 		(sheetname "/Microcontroller/")
 		(sheetfile "oresat-batteries-sch-microcontroller.kicad_sch")
@@ -69549,6 +72501,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9d73f54a-c0dd-44a2-9201-f08378125938")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e26bb9c-9d9a-418f-8267-d300f9409fce")
 			(effects
 				(font
 					(size 1 1)
@@ -69923,6 +72888,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d6b61bb7-51d2-4a7f-851e-1b8c59bc2fe6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/28a14e80-7db9-4479-9e8d-dee9b85870e6")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -70196,6 +73174,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "59fed548-c8d2-4695-9707-8b4bb41e88bc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "N"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c4f54218-509d-44f3-9aff-d1d10f5d097f")
 			(effects
 				(font
 					(size 1 1)
@@ -70530,6 +73521,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "80258061-9029-402e-bd86-24c021684ada")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "52574e39-6e11-4854-9361-b2f1453c33d6")
 			(effects
 				(font
 					(size 1 1)
@@ -70920,6 +73924,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ca877574-303f-400c-bca7-80a8525ed3bd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/6961401b-e5a2-49f7-a1ec-f5b8ff2c9343")
 		(sheetname "/Battery Pack 2 (TOP)/")
 		(sheetfile "oresat-batteries-sch-pack-2.kicad_sch")
@@ -71087,6 +74104,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0c5d7208-2030-49a7-8b34-f6a2f1e620be")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f1a3fea0-ef0d-4a1f-82c7-5da73b085296")
 			(effects
 				(font
 					(size 1 1)
@@ -71531,6 +74561,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "09c657b9-46b0-4f90-99c7-ae8ddebdb72e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/f8ace38b-6dec-4e45-9c22-bd39adfefb48")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -71797,6 +74840,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a16d1d40-016d-4526-9062-96c80101c037")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/48710dc6-39e8-4b09-b546-c98238e075c1")
 		(sheetname "/Microcontroller/")
@@ -72056,6 +75112,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5d96f6df-0c7f-4c6b-9662-5b206fc45a24")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "N"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "374c9c83-35c9-4b14-9454-ada3b69eb4fa")
 			(effects
 				(font
 					(size 1 1)
@@ -72330,6 +75399,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e429bb5b-9fda-4bba-8cca-1a019e52501d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/8d583163-09c5-4846-a97b-70c3ed182ace")
 		(sheetname "/Microcontroller/")
@@ -72544,6 +75626,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b52b432a-1bbf-49c4-a669-a05a2e6cdcad")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/19368390-71cf-45f2-9016-ad1a9ae1d9ab")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
 		(sheetfile "oresat-batteries-sch-pack-1.kicad_sch")
@@ -72657,6 +75752,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "af505ae7-0202-48e5-8fcc-2dfd35d7b128")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/e7cf0e5d-dde3-47d3-99f1-5a5ca936d753")
 		(sheetname "/Battery Pack 2 (TOP)/")
 		(sheetfile "oresat-batteries-sch-pack-2.kicad_sch")
@@ -72763,6 +75871,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "adaded74-9153-400b-80e0-040e907bd473")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ef708da8-ed9e-420d-8b9b-7a990208bdea")
 			(effects
 				(font
 					(size 1 1)
@@ -72928,6 +76049,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ee9e3096-f999-4a4f-ae3d-c133ff41d864")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fc98efab-c6ef-4ba2-b931-b205aa9d4b37")
 			(effects
 				(font
 					(size 1 1)
@@ -73195,6 +76329,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c4a118c9-d92d-41b1-8658-f3ab4987f84c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dfe7fec4-788f-40ee-beaf-59be6ba9965a")
 			(effects
 				(font
 					(size 1 1)
@@ -73569,6 +76716,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "80af3895-8c5e-425f-8e90-aa8887e0aa9d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/305ed29b-8152-4f75-b4df-44a6bf11f48f")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -73835,6 +76995,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ca82eee7-6547-4c76-b5e5-daff63a93f91")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/68810e50-deab-400a-9111-d6e77020ca2b/adf263d9-1c63-4adf-9e58-ec06f10cacc7")
 		(sheetname "/Heaters/")
@@ -74094,6 +77267,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ea8a1be9-4696-4534-b486-95a6b95a47e4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9dae998f-5799-45ec-97f5-613da015f5d3")
 			(effects
 				(font
 					(size 1 1)
@@ -74527,6 +77713,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "23ba4edb-ca99-4add-ad4e-7f86c87f4763")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/5da09230-9bd8-4c38-b8ba-6a1071b31635")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -74787,6 +77986,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3d0b709f-2256-4686-a5a8-01b7b629152d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "N"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ab941946-2e85-40d9-83fb-4783d0c90ff3")
 			(effects
 				(font
 					(size 1 1)
@@ -75118,6 +78330,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5f5bec6d-a42a-470b-80c1-c31a45e3d618")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/7e2c1f3d-b487-4ea8-8ead-090d1de8aed4")
 		(sheetname "/Battery Pack 2 (TOP)/")
 		(sheetfile "oresat-batteries-sch-pack-2.kicad_sch")
@@ -75398,6 +78623,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "04a8f105-16cd-48d5-8b61-f5d7cc8f9bf8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/3bed12d7-7b69-4046-a0cc-80181d4100ad")
 		(sheetname "/Microcontroller/")
 		(sheetfile "oresat-batteries-sch-microcontroller.kicad_sch")
@@ -75565,6 +78803,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "860e4d91-debd-4ee0-bb4c-b693a571e5b3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c6a3c2c5-50cd-4cd1-96e8-8aa0a0f1ec2f")
 			(effects
 				(font
 					(size 1 1)
@@ -76010,6 +79261,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9de44c54-bdc3-4bb0-a3e1-472582ab3223")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/ed9b6f03-01e9-449d-b548-dad58178e9f2")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
 		(sheetfile "oresat-batteries-sch-pack-1.kicad_sch")
@@ -76342,6 +79606,19 @@
 				)
 			)
 		)
+		(property "Shared" "N"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "467db52d-5162-4ae7-9e8d-2997a207063d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/5b4d912d-6613-4850-a912-01d28ce504a9")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -76602,6 +79879,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "14eb0d7c-8873-4498-a65e-ff8388e4182c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a2c421b2-f9fa-47c4-9a15-7f2490406454")
 			(effects
 				(font
 					(size 1 1)
@@ -76987,6 +80277,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8164d412-3269-4470-8e9b-32f0ff6209c4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/68810e50-deab-400a-9111-d6e77020ca2b/73aaa499-c62f-4483-943c-67925f7954a8")
 		(sheetname "/Heaters/")
@@ -77253,6 +80556,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f324a135-4ff5-4680-a677-8b0478f2e29e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/82c8c8d9-1bd3-4a17-a8ba-9b625df910f6")
 		(sheetname "/Microcontroller/")
@@ -77511,6 +80827,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3120db54-e952-4e82-a811-f399bd287351")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e5cf453a-c3c2-4ab7-8de1-e6a5918a97ad")
 			(effects
 				(font
 					(size 1 1)
@@ -77842,6 +81171,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4d288a45-0c0f-481f-afdf-44b94d474760")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "N"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5bc59c67-d1a1-4330-b7ea-aa5cd29e30b4")
 			(effects
 				(font
 					(size 1 1)
@@ -78275,6 +81617,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2502d90e-f274-4ce6-89cb-1ce8873204f7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/ed280bbc-0afd-48ba-94f0-b58e240111af")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -78553,6 +81908,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f9ceda11-8eff-45ec-9e80-6e9a9a022eff")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/fd55605c-ab22-4c8a-968a-35f57a09febb")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -78800,6 +82168,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "66af1333-b89a-4e76-9a3e-a24c672d5fa7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "36ae7715-e93e-4cea-831e-7224d2dfa1bb")
 			(effects
 				(font
 					(size 1 1)
@@ -79073,6 +82454,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "44cdb69c-c35c-4993-9e0d-8c7640edadaf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/022b8d0c-c29c-46da-8d42-3e4cc153380c")
 		(sheetname "/")
@@ -79332,6 +82726,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "10264d52-5526-4306-b50a-4569ac31a576")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "39b51e09-a094-4579-b574-cd465e60b564")
 			(effects
 				(font
 					(size 1 1)
@@ -79605,6 +83012,19 @@
 				)
 			)
 		)
+		(property "Shared" "N"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "50c8fbd8-0732-4cd8-bd67-802b38a26a85")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/194d8a70-bd5f-492f-9f80-7e743a11e69a")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -79871,6 +83291,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2f040cf8-ea6c-45ff-8f7e-871406e927b3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/68810e50-deab-400a-9111-d6e77020ca2b/43e2c0cc-7e17-4b2b-a01e-a6d8576591db")
 		(sheetname "/Heaters/")
@@ -80129,6 +83562,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fdd831f1-31b7-4f97-b88e-db8e2e955d9f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "62669be0-c7b6-49a9-9534-d532ff8b814e")
 			(effects
 				(font
 					(size 1 1)
@@ -80555,6 +84001,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "61112d31-0115-4d2a-9676-84fb01f005d5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/0a9b907b-6e28-41df-b727-2892d7f4cc83")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -80802,6 +84261,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e13a544c-ecf4-4deb-a230-64fc1642aa0e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bbe624c5-5a07-4328-8f7d-301d73d5646c")
 			(effects
 				(font
 					(size 1 1)
@@ -81075,6 +84547,19 @@
 				)
 			)
 		)
+		(property "Shared" "N"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "89bfe358-da46-4061-8031-a337e86215d9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/19a3368b-3401-436f-9cc0-a1a6c8288a5c")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -81334,6 +84819,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bf9a7cc0-af29-4c40-93c1-2db15d32c668")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a9c3b155-ed67-4305-af30-9ac25667d6d1")
 			(effects
 				(font
 					(size 1 1)
@@ -81606,6 +85104,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "704a39a5-b3e9-4be1-a499-f88121eaa7a1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/68810e50-deab-400a-9111-d6e77020ca2b/425b4337-ba77-42e0-a064-c4d85a85afb2")
 		(sheetname "/Heaters/")
@@ -81781,7 +85292,7 @@
 				)
 			)
 		)
-		(property "Value" "MAX7310"
+		(property "Value" "MAX7310ATE+"
 			(at 0 3.33 270)
 			(layer "F.Fab")
 			(uuid "4fe90f02-0850-41bf-98ef-7e7f8f03a09d")
@@ -81887,6 +85398,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "81d8fff2-ba88-4b01-a640-d4204c4c07b6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f3c376ae-d656-420d-b694-8b64861fc828")
 			(effects
 				(font
 					(size 1 1)
@@ -82551,6 +86075,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "26ce4884-578a-4855-9941-286c950cc114")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Diodes*PowerDI3333*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/a293eb10-725c-4ddf-9dae-c2ec3fb8d0d7")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -82906,6 +86443,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7263090c-7306-453f-a6d8-6675c71cefef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/564b7ccc-0ec9-4230-8af0-933f9944d6e6")
 		(sheetname "/OreSat Power Domain (OPD)/")
 		(sheetfile "oresat-batteries-sch-power.kicad_sch")
@@ -83073,6 +86623,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0fe30e3e-d8f1-4fd1-89f0-6f7959d5a9a9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c18641f0-8813-43c6-b711-037d8070eef5")
 			(effects
 				(font
 					(size 1 1)
@@ -83465,6 +87028,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "225f113f-7b37-4548-80bb-ba68a1875a08")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/1c16d278-ddc9-4fc8-a7cf-4704b0f52e1a")
 		(sheetname "/Battery Pack 2 (TOP)/")
 		(sheetfile "oresat-batteries-sch-pack-2.kicad_sch")
@@ -83623,6 +87199,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "23178249-fe48-4d9d-a24b-69bd0a94c216")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f966743a-218f-4df5-aab0-6327c64f384e")
 			(effects
 				(font
 					(size 1 1)
@@ -83896,6 +87485,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "53d41e96-071c-4a0d-a30d-172ea701f109")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/310b5ba6-9131-4019-ac43-13be57c8315a")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -84162,6 +87764,19 @@
 				)
 			)
 		)
+		(property "Shared" "N"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1d88e7fb-2a6c-408c-8ccd-52e91dfb8e5f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/fa0bd353-4338-46ff-b4ee-8301482c4ae0")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -84376,6 +87991,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0a55a7de-fad5-4061-92d9-1abea9b06948")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/3142253f-6341-44cc-b06c-b53cafd48e5b")
 		(sheetname "/OreSat Power Domain (OPD)/")
 		(sheetfile "oresat-batteries-sch-power.kicad_sch")
@@ -84482,6 +88110,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1af5b0a2-4f5b-475d-9bab-95a7d362a0cd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d4bfc9a0-df6d-4cdc-8e8f-24dc9e0d8598")
 			(effects
 				(font
 					(size 1 1)
@@ -84647,6 +88288,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bad52dff-d907-44c6-859d-018328fa3d1c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "afd857ac-38e7-4e7d-92c6-85415c77f5d7")
 			(effects
 				(font
 					(size 1 1)
@@ -84920,6 +88574,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1c74534d-ebc9-46bf-8931-abc5ca1d7378")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/e91f179e-245e-49ee-998c-93c1c1bf7780")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -85179,6 +88846,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8edfab69-29e1-46b8-95e7-8f9ad45f1267")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6a03f2ac-3d80-465c-859b-df6a49b8b3a9")
 			(effects
 				(font
 					(size 1 1)
@@ -85453,6 +89133,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "084bf14b-6edc-44bf-9d62-83c8f26d7ecc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/68810e50-deab-400a-9111-d6e77020ca2b/5bba7a91-0e1e-4581-afc6-eb539bf5cb21")
 		(sheetname "/Heaters/")
@@ -85718,6 +89411,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8eb5f245-9072-4056-99d9-8314d55fdeb4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/ee85a5b1-e235-4e23-8c30-5f355553c6e4")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -85952,6 +89658,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b02e4c44-2b60-407c-abd8-e35f7d007b67")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/0c2a3270-ae59-4a64-b4dd-9c2cf75f26bb")
 		(sheetname "/Battery Pack 2 (TOP)/")
 		(sheetfile "oresat-batteries-sch-pack-2.kicad_sch")
@@ -86058,6 +89777,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f3cbcc7d-1af0-441d-8117-84d58a91658b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1b92c512-6615-40a0-bb67-0846af083afe")
 			(effects
 				(font
 					(size 1 1)
@@ -86223,6 +89955,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7e97217d-8f92-4982-8b64-b2a7719b7271")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "28e3f547-ba8c-4121-97e5-e77f86af1645")
 			(effects
 				(font
 					(size 1 1)
@@ -86496,6 +90241,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d6dcf86b-c557-4242-8a62-d93329eaa5bf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/a4fee2df-bafb-46b4-a45a-0dc4f1d4ebb0")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -86755,6 +90513,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ef3c1346-e800-4419-8aa1-c6c95684ae4c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "beeadc36-7583-4f31-be66-96368f59b765")
 			(effects
 				(font
 					(size 1 1)
@@ -87029,6 +90800,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f4190d21-498b-4e0f-9ae6-6f576085c81b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/bf980e01-a41d-4be9-8ab0-1d3f7548a3be")
 		(sheetname "/Microcontroller/")
@@ -87294,6 +91078,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3375423d-4645-4a98-a215-fb944241e912")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/68810e50-deab-400a-9111-d6e77020ca2b/a8669ba9-c759-479f-bba4-c97d137b76b1")
 		(sheetname "/Heaters/")
@@ -87517,6 +91314,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "36b7ba27-ea11-4764-a26b-0882e04eb8ea")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/da5875ab-387a-4454-9ee5-a2632b089826")
 		(sheetname "/OreSat Power Domain (OPD)/")
 		(sheetfile "oresat-batteries-sch-power.kicad_sch")
@@ -87677,6 +91487,19 @@
 				)
 			)
 		)
+		(property "Shared" "N"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d6e439ac-171c-42db-9d07-624ba38b2c8e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/fe77fe57-1c98-4fc4-895a-dfd513a3f686")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
 		(sheetfile "oresat-batteries-sch-pack-1.kicad_sch")
@@ -87686,6 +91509,7 @@
 				(pins "1" "2")
 			)
 		)
+		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -3.625 34.5)
@@ -87995,6 +91819,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "56bdb117-fff3-45a5-b61a-7ee67246a1e9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/318412d6-5ffd-4057-97e4-77217ed6960f")
 		(sheetname "/Battery Pack 2 (TOP)/")
 		(sheetfile "oresat-batteries-sch-pack-2.kicad_sch")
@@ -88152,6 +91989,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7384e792-4ec5-4b24-b38c-5c1b73ec59f5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "feb239f8-a652-42e0-a542-38c28520f4d6")
 			(effects
 				(font
 					(size 1 1)
@@ -88491,6 +92341,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ea99d9dc-bce1-4d84-8c9a-e0ada178d49a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/de0af3fd-5ab8-478f-a39f-e1b4cdbe08b3")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -88757,6 +92620,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c0676f2e-ff79-433b-b4ca-bd678b47e7de")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/581a5a12-4458-4a50-adb3-834ff95e58d0")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -88971,6 +92847,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f1639d03-1ee3-4ed8-97ca-b55c8939cf74")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/a6bbec23-7080-46aa-b2b9-10f2d73b4936")
 		(sheetname "/Battery Pack 2 (TOP)/")
 		(sheetfile "oresat-batteries-sch-pack-2.kicad_sch")
@@ -89129,6 +93018,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e38cf68b-c0a8-41c5-94ce-095abf44bd97")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "N"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0a8f954d-d0e4-4d26-be96-98a404612298")
 			(effects
 				(font
 					(size 1 1)
@@ -89402,6 +93304,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cf8345b3-cb7f-4359-8eb8-051cf7f8e649")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/b99a9a37-5c79-443e-b01a-5dac5323bbab")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -89668,6 +93583,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "91290365-6fa4-4dd8-9e4c-27071603b1fa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/80aee5cb-025b-43a6-965b-3957b0faa2f4")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -89882,6 +93810,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "95a7a1a7-a204-4a92-9e28-36f680407fe1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/3876716f-a705-44e4-b6cd-63fc78ae1348")
 		(sheetname "/Battery Pack 2 (TOP)/")
 		(sheetfile "oresat-batteries-sch-pack-2.kicad_sch")
@@ -90040,6 +93981,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b6914209-4dec-4606-8e9b-7749d605d21f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4151fe5a-605f-4577-bcd3-ccb365e108ef")
 			(effects
 				(font
 					(size 1 1)
@@ -90313,6 +94267,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b1a26ad2-45d9-4424-8034-73608f5c9a94")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/68810e50-deab-400a-9111-d6e77020ca2b/34ba07ea-d020-4801-88ac-776366b5a820")
 		(sheetname "/Heaters/")
@@ -90525,6 +94492,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3822e3b0-92ce-42cd-ab3f-90aa048b5d5e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/eb2709bf-ae1c-472d-89c8-bc9e45f18305")
 		(sheetname "/Microcontroller/")
 		(sheetfile "oresat-batteries-sch-microcontroller.kicad_sch")
@@ -90683,6 +94663,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d7609bfa-3aed-4c6b-a27c-f25b26b324df")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2f84196a-3f65-4bd5-945b-f011ae49e93b")
 			(effects
 				(font
 					(size 1 1)
@@ -90956,6 +94949,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "81ed5813-4cdf-4aea-ba06-6c4cbb3457f9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/b5a0f333-190a-4352-83d4-5694306745fb")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -91222,6 +95228,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1baa1f4d-8299-49b0-b8f3-cbd0ce86df1e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/693b85ff-3448-42e5-a18e-d5763f000458")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -91481,6 +95500,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "76bf1677-892b-4476-96de-64a4e42fa139")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "N"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c8ac3d73-b27b-45e3-beaa-70b7ee0e5422")
 			(effects
 				(font
 					(size 1 1)
@@ -92096,6 +96128,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "90fa195e-77ed-4ba2-b602-f17a6cf0f771")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/66044632-9303-4468-b236-768a5796b210")
 		(sheetname "/Microcontroller/")
@@ -92356,6 +96401,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3ab9ff11-b70b-4375-bcca-a1ab9100ce88")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f8822af8-7864-4213-bc42-d5a27cdb0762")
 			(effects
 				(font
 					(size 1 1)
@@ -92695,6 +96753,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7ccb3ab8-2a4d-47ea-bb46-acf190e3cda2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/57ecbd0a-9dcd-4450-aef5-bd4add61f3eb")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -92954,6 +97025,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0b544d98-367f-463e-8ae5-ae0dc59bf11d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b7223aaa-6cd3-456d-89ae-b7fb6cd2548d")
 			(effects
 				(font
 					(size 1 1)
@@ -93222,6 +97306,19 @@
 				)
 			)
 		)
+		(property "Shared" "N"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f2010c86-c6ab-4c23-8729-e96c05c3a9c9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/913b6d24-0127-435d-bb1f-d3d27e0223e6")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
 		(sheetfile "oresat-batteries-sch-pack-1.kicad_sch")
@@ -93231,6 +97328,7 @@
 				(pins "1" "2")
 			)
 		)
+		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -3.625 -36.525)
@@ -93540,6 +97638,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "809dce62-bacc-4a6c-beb3-b221063af5a0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/d65ecf42-6154-411c-bb36-57d0fa06e8e5")
 		(sheetname "/Microcontroller/")
 		(sheetfile "oresat-batteries-sch-microcontroller.kicad_sch")
@@ -93698,6 +97809,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "62298607-47ca-43a7-a8ad-b2c73c220133")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "507fb23c-6b7c-47d1-9d6c-6fd1f09efb56")
 			(effects
 				(font
 					(size 1 1)
@@ -93919,6 +98043,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "495de824-27cc-4f11-8ce6-cadfbddf8e35")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/349b599a-2b0c-4816-b9df-5cc496f417e9")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
 		(sheetfile "oresat-batteries-sch-pack-1.kicad_sch")
@@ -94007,7 +98144,7 @@
 				)
 			)
 		)
-		(property "Description" "Mosfet Array 20V 2A 600mW Surface Mount SOT-26"
+		(property "Description" "Mosfet Array 2 P-Channel (Dual) 20V 2A 600mW Surface Mount SOT-26"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -94045,7 +98182,7 @@
 				)
 			)
 		)
-		(property "MFR" "Diodes Incorporated"
+		(property "MFR" "Diodes Inc"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -94077,6 +98214,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6de4a0d8-00ad-488d-9160-47800110233d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "90282a63-c684-44f5-a025-f87d9ef929d8")
 			(effects
 				(font
 					(size 1 1)
@@ -94494,6 +98644,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "24898869-a30c-40f0-af6a-4db84c37de9c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/6b8d8d61-8d50-48b4-ad9f-f7f1fc3257e9")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -94706,6 +98869,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "19a2674d-de4b-43ff-b7cd-ab80e7828522")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/59bc7054-bbb9-44e9-afae-06216c49895f")
 		(sheetname "/Battery Pack 2 (TOP)/")
 		(sheetfile "oresat-batteries-sch-pack-2.kicad_sch")
@@ -94864,6 +99040,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d044238e-56dc-42aa-bb90-6e5296eaa328")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4f074984-0a06-40c1-87a9-91d4e12e5528")
 			(effects
 				(font
 					(size 1 1)
@@ -95132,6 +99321,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5d893e89-ea3b-4b12-b558-187363f04ecc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6953114d-fcf6-4e36-82bc-a3865cb04033")
 			(effects
 				(font
 					(size 1 1)
@@ -95463,6 +99665,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "695faccc-3639-4f95-8bdb-5575a54030b0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/87a8f00e-c4fc-4881-941a-5c24f7dee307")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -95723,6 +99938,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "283703e0-0180-4abb-8d41-bf6257306a3f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "db308773-c712-4611-9903-958437414e2a")
 			(effects
 				(font
 					(size 1 1)
@@ -96062,6 +100290,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c10f913c-67cf-4deb-b485-1df09c1622b9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/e74884c6-5cba-4394-ae4f-2942a85dc7c8")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -96276,6 +100517,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d90c81ee-46ec-4bbf-9e52-e41de9cac630")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/0790215c-899f-4b1b-b92a-4c60b88ff14d")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
 		(sheetfile "oresat-batteries-sch-pack-1.kicad_sch")
@@ -96382,6 +100636,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8ff9710d-43f4-4bbb-90d0-8f9de9239fa8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ff0a65f7-5655-4881-ae10-590cbea1a916")
 			(effects
 				(font
 					(size 1 1)
@@ -96547,6 +100814,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a130ded9-743c-4e67-a750-8ea90d1a88bd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "N"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2a9521b4-2dac-44ee-89dd-ba3ba4374b2d")
 			(effects
 				(font
 					(size 1 1)
@@ -96820,6 +101100,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fa0e9538-e52b-4a0c-af8c-8a98ec6ca04e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/605314a6-a566-4005-a379-85993ace928e")
 		(sheetname "/Microcontroller/")
@@ -97079,6 +101372,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "01e19d72-08ac-47cb-b694-98a1348b1fcd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "02d70dc1-6a0e-4ffa-ba5b-53c05357ab29")
 			(effects
 				(font
 					(size 1 1)
@@ -97352,6 +101658,19 @@
 				)
 			)
 		)
+		(property "Shared" "N"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bbca45f8-dd40-4ed3-8935-5cb562cd6645")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/03a867ac-9694-427b-b799-5ff8d1574699")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -97566,6 +101885,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5eb7fc22-a7fb-4d6b-a6d7-b14a595193b3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/af80b63b-f74c-49db-94f9-074e42051a71")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
 		(sheetfile "oresat-batteries-sch-pack-1.kicad_sch")
@@ -97724,6 +102056,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cc7adec9-3a01-491f-bc5d-3868f8f00af9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9a7269b9-cbcd-4127-b36e-987efe984234")
 			(effects
 				(font
 					(size 1 1)
@@ -97999,6 +102344,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bb75924b-76dd-4d2a-9f5b-8e7be87d4e9f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1495a42d-453f-4f05-99e5-cfa19b7f5a90")
 			(effects
 				(font
 					(size 1 1)
@@ -98444,6 +102802,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "320ebd53-60b9-495a-8368-257b95451419")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/38c9e132-bb2f-4497-806f-f3928675d44e")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -98768,6 +103139,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "40f6becd-493a-46cb-a180-3c07eb1f3a85")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/c58ebc57-2204-40b5-a833-bd75abea0698")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -99026,6 +103410,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5a91d19d-bc97-4127-9fd8-f3115559e40e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0595d97d-f815-4530-9304-7c14236a3d4c")
 			(effects
 				(font
 					(size 1 1)
@@ -99366,6 +103763,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "71364568-d850-4131-8e21-872b020d37c1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Vishay*PowerPAK*1212*Single*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/9ac59e8f-bc52-42f2-a8fe-3b18c42967b6")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -99681,6 +104091,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bbd9d87c-775c-4b54-94ce-5af665429e99")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/1a74b0d8-488b-4530-84d4-9f0d0eec0279")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
 		(sheetfile "oresat-batteries-sch-pack-1.kicad_sch")
@@ -99842,6 +104265,19 @@
 				)
 			)
 		)
+		(property "Shared" "N"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "da766ff3-e238-4738-82b0-86008f4baf4c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/e0dfa8ee-3160-458c-8640-12c90b64a424")
 		(sheetname "/Battery Pack 2 (TOP)/")
 		(sheetfile "oresat-batteries-sch-pack-2.kicad_sch")
@@ -99851,6 +104287,7 @@
 				(pins "1" "2")
 			)
 		)
+		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -3.625 34.5)
@@ -100212,6 +104649,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b50e44c6-632e-428e-b78e-beb6893fa462")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/1bf00d60-f3ca-41e1-8c73-9a131f50749f")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -100471,6 +104921,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fecae762-6afb-4d77-abe5-e96e1acb8803")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dafb9a45-e91e-49fe-a0e7-48b5a1f6000d")
 			(effects
 				(font
 					(size 1 1)
@@ -100746,6 +105209,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e1d4d212-2869-4eec-be1a-20658cf2a039")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ea5d5361-f66b-4da4-9e07-59548ca22f1d")
 			(effects
 				(font
 					(size 1 1)
@@ -101199,6 +105675,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c6372f8-4037-49c8-baee-c6cfb68fd905")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/68810e50-deab-400a-9111-d6e77020ca2b/06fbed69-f8de-44f9-95a5-98685ad5b4b2")
 		(sheetname "/Heaters/")
 		(sheetfile "oresat-batteries-sch-heater.kicad_sch")
@@ -101636,6 +106125,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4ff41b60-6bd2-4f73-85ae-a7b3cbbdc103")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/d9cec73c-d66d-4387-940b-6de2ab471430")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -101896,6 +106398,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ce914cf8-9a5c-4f6d-a6ef-3c4fdfadd493")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b8091219-a4bc-492c-aa94-7d6d956e6ab1")
 			(effects
 				(font
 					(size 1 1)
@@ -102270,6 +106785,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2911f008-6e43-4cd9-88ce-c24b9b65b553")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/23107780-b26b-41ed-92df-6d9f0edb1e71")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -102536,6 +107064,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f5bf2592-f4ea-4f3b-99d1-6286a9524fe3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/5532fa52-94df-4a57-ad15-2514a8e90761")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -102795,6 +107336,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "55c74669-21ff-479f-be2f-9ec3b0344f54")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "484f7006-5185-4dae-a833-814a7474de6f")
 			(effects
 				(font
 					(size 1 1)
@@ -103070,6 +107624,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "14d0457a-5f92-48a4-b4ed-fa30bb3b9665")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "933ac114-b9be-4aa1-a3ec-b8473bf74a28")
 			(effects
 				(font
 					(size 1 1)
@@ -103513,6 +108080,19 @@
 				)
 			)
 		)
+		(property "Shared" "N"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0c71fb45-eb25-4ec8-aacc-876ec4131c90")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/ef580ef3-0262-4eea-a9f3-7e90ee7c1657")
 		(sheetname "/Battery Pack 2 (TOP)/")
 		(sheetfile "oresat-batteries-sch-pack-2.kicad_sch")
@@ -103900,6 +108480,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "77a4c3fa-ae2a-41d2-a665-a6bf6d76f1ab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Fiducial*")
 		(path "/54e0d3e9-470a-4b6c-b3f9-efc1b07f2417")
 		(sheetname "/")
@@ -104067,6 +108660,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "59ecd0a2-7715-44bb-87cd-6cc615ed0e0a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d2ef5491-6d6c-497d-abd5-27178c9bf00e")
 			(effects
 				(font
 					(size 1 1)
@@ -104287,6 +108893,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6268bd18-8451-4c3f-8067-930def75369b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/9952bedf-fe0d-48ae-a210-501fb1390541")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
 		(sheetfile "oresat-batteries-sch-pack-1.kicad_sch")
@@ -104445,6 +109064,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "23cdaf58-e608-467b-83dd-28a1b20515d1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a31d63fa-3f58-4050-93ac-4d54963ff685")
 			(effects
 				(font
 					(size 1 1)
@@ -104718,6 +109350,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8d8cf902-43e6-4715-aa26-409163c33a35")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/cbc76ddc-05d9-482c-84a8-c77c62d094bc")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -104976,6 +109621,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3f5c23ed-de90-4e13-a42c-ea123a9d1976")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "94c6c549-1bd7-46fb-814a-e0b021d3262d")
 			(effects
 				(font
 					(size 1 1)
@@ -105388,6 +110046,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "46ca91eb-6703-4a1e-98b5-24760332fe93")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/1a81ac52-bd67-4290-9ab8-2f11feaf66d0")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -105626,6 +110297,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fc6838c9-05fa-4718-83da-0dcdb163e0b7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "feec17f3-5532-4255-94a1-b59931c6ad06")
 			(effects
 				(font
 					(size 1 1)
@@ -105899,6 +110583,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e375669f-e5a4-4e4f-8195-61bf8addceb5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/f07b789e-3f45-4cb9-9254-793bc581b121")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -106165,6 +110862,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4f84a513-eb9b-46e5-aac4-71ed0be3e64a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/1220146e-d7ba-4fb0-a5a5-400426484849")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -106424,6 +111134,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5b40b7ba-86c7-41bd-af36-be556f4bf693")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cfda10d7-53f5-4d3b-a40b-e5e2cb82bade")
 			(effects
 				(font
 					(size 1 1)
@@ -106698,6 +111421,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e3dd7a51-4799-4c74-87c3-ad8d395a36e6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/4593e784-8e01-4c89-afd4-fc37c8eb2bc4")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -106912,6 +111648,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d54b1356-dec8-49ec-b20e-9bf2c866af67")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/3af7a90e-c2f9-4ac5-9576-5166503abdb5")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
 		(sheetfile "oresat-batteries-sch-pack-1.kicad_sch")
@@ -107070,6 +111819,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f39949b3-fc3b-4dce-964f-e58cccc042b1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "75929e21-a4b4-40fb-a13a-b995b758c73d")
 			(effects
 				(font
 					(size 1 1)
@@ -107343,6 +112105,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7f63cc0e-47ea-491e-81bb-4936337163c8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/ba322d7c-ea7a-404c-bfa6-d052a3eaf3e3")
 		(sheetname "/Microcontroller/")
@@ -107602,6 +112377,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "421d8a94-1115-4807-9a83-bcb2df2e21ca")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "639eefc4-96bc-40c1-bbed-4a0c578876cf")
 			(effects
 				(font
 					(size 1 1)
@@ -107876,6 +112664,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5ab1374c-e45b-4d4c-a59a-bd205981614e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/e11142c5-97ca-4e33-b305-87b0974b5882")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -108135,6 +112936,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "840c3201-3c58-47c3-a4f5-2dcb476adc0f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3b6d73a9-101c-4f33-b059-cc3e17e44161")
 			(effects
 				(font
 					(size 1 1)
@@ -108408,6 +113222,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "082c48b1-058d-42c5-9d85-d225a2b9a086")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/714b8cb1-7fa6-448b-9eed-93330aa30436/add7172b-dad6-46bb-af3d-deef5006b46c")
 		(sheetname "/Battery Pack 2 (TOP)/")
@@ -108674,6 +113501,19 @@
 				)
 			)
 		)
+		(property "Shared" "N"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a932301a-e3c9-4e97-934a-35cbf1abce7b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Inductor_* L_* *Ferrite*")
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/7fc0fdb6-916c-41a9-b6b3-2bfe7efcd4b9")
 		(sheetname "/Microcontroller/")
@@ -108889,6 +113729,19 @@
 				)
 			)
 		)
+		(property "Shared" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6d8766b6-bf88-43ea-a73e-0facdc882eba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c4456b0a-0d66-4ba0-9a73-446bd0eb7246")
 		(sheetname "/")
 		(sheetfile "oresat-batteries.kicad_sch")
@@ -109047,6 +113900,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cca20e83-5673-4312-aeeb-0a9d59c0cafb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "857da075-c627-40f3-aa76-d592b5444c92")
 			(effects
 				(font
 					(size 1 1)
@@ -109320,6 +114186,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "13579eef-d44a-45ae-b88d-f2d319b0f630")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/91104eb8-7ebc-4df4-be91-014da55faec0")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -109579,6 +114458,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9b3e8c47-ff3f-4774-9779-b6c8de696356")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7dc07a94-fc4b-4ccb-94f9-42befb4165c6")
 			(effects
 				(font
 					(size 1 1)
@@ -109852,6 +114744,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cedde517-f1ae-46e9-b2b3-22ad8848eb9b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/60cc160f-89b6-42ae-bb0a-7f727f347e07/f12a97b0-f2d2-495c-8bfb-dc1b36d1ae7b")
 		(sheetname "/Microcontroller/")
@@ -110111,6 +115016,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a3d57be1-ad80-4069-bfdb-9d0ecc288b7b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a37ce610-0230-41cb-8460-512647644e06")
 			(effects
 				(font
 					(size 1 1)
@@ -110384,6 +115302,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9482a9b6-62b4-43ce-9497-5d658f6d39ce")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/825d8273-a5eb-4594-9c05-1a3ee01e259d/7054a04c-4651-4852-8ebc-38e6152c6169")
 		(sheetname "/OreSat Power Domain (OPD)/")
@@ -110643,6 +115574,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5034189a-805b-48a2-ac9c-a7aa980f55da")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "591ed840-9ee8-40b8-97dd-a3c2fb050c1b")
 			(effects
 				(font
 					(size 1 1)
@@ -110916,6 +115860,19 @@
 				)
 			)
 		)
+		(property "Shared" "Y"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "16bdab44-eeee-42c0-8387-fd9df2fa1b1c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/80ae2c22-7932-4cbd-bc9c-a350bdf6c1aa/e92323c0-19a6-443d-a8c7-ab514b87c28e")
 		(sheetname "/Battery Pack 1 (BOTTOM)/")
@@ -111176,6 +116133,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7cac19a2-de29-42a3-a790-e79b93788dc3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6cdf9aa9-3395-410b-8029-0cae5b657c54")
 			(effects
 				(font
 					(size 1 1)
@@ -111508,6 +116478,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "574c5007-85c4-4943-9165-c4dcbc4e5543")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Shared" "Y"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2409b185-a8f0-480d-af94-6fd28aeaa2b1")
 			(effects
 				(font
 					(size 1 1)
@@ -112817,6 +117800,20 @@
 				(justify mirror)
 			)
 		)
+		(property "Shared" "N"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2c923768-a887-4d96-a3ff-228e04fd54de")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/f6a0a841-0a30-4888-a6e3-30847795067a")
 		(sheetname "/")
 		(sheetfile "oresat-batteries.kicad_sch")
@@ -112826,6 +117823,7 @@
 				(pins "C" "NC" "NO")
 			)
 		)
+		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -6.4 -1.1)
@@ -113956,6 +118954,20 @@
 				(justify mirror)
 			)
 		)
+		(property "Shared" "N"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "550119e1-2044-405a-b8c5-cddd928bc17d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/5600e4c2-ec20-40d3-9b26-4679d8296948")
 		(sheetname "/")
 		(sheetfile "oresat-batteries.kicad_sch")
@@ -113965,6 +118977,7 @@
 				(pins "C" "NC" "NO")
 			)
 		)
+		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 6.4 5)
@@ -115096,6 +120109,20 @@
 				(justify mirror)
 			)
 		)
+		(property "Shared" "N"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "badbd13b-7fda-4448-b80a-9e5262807d5b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/3e27d04d-cacf-4562-998e-9370abbe2ef2")
 		(sheetname "/")
 		(sheetfile "oresat-batteries.kicad_sch")
@@ -115105,6 +120132,7 @@
 				(pins "C" "NC" "NO")
 			)
 		)
+		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -6.4 5)
@@ -116573,6 +121601,20 @@
 				(justify mirror)
 			)
 		)
+		(property "Shared" "N"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "98202986-2f74-4917-9ecb-cec62dfaf814")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/0c48a38a-6587-4d1a-b10a-7e682a49eafe")
 		(sheetname "/")
 		(sheetfile "oresat-batteries.kicad_sch")
@@ -116582,6 +121624,7 @@
 				(pins "C" "NC" "NO")
 			)
 		)
+		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 6.4 5)
